@@ -294,18 +294,14 @@ Original projects developed and published by JSP-IT Solutions under their own op
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync. Edit a description in the repository's About text; edits here are overwritten. -->
 
-- **[Configuration Baseline](https://github.com/JSP-IT/configuration-baseline)** — A lightweight, read-only Go utility for comparing system or application configurations against approved baselines.<br>
-  Go · MIT · [![Latest release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline?label=release)](https://github.com/JSP-IT/configuration-baseline/releases/latest)
-- **[Integration Contract Tester](https://github.com/JSP-IT/integration-contract-tester)** — Local .NET compatibility checks for OpenAPI and JSON Schema API contracts.<br>
-  C# · MIT · [![Latest release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester?label=release)](https://github.com/JSP-IT/integration-contract-tester/releases/latest)
-- **[MCP Capability Registry](https://github.com/JSP-IT/mcp-capability-registry)** — Local-first MCP server capability inventory and deterministic change comparison.<br>
-  TypeScript · MIT · [![Latest release](https://img.shields.io/github/v/release/JSP-IT/mcp-capability-registry?label=release)](https://github.com/JSP-IT/mcp-capability-registry/releases/latest)
-- **[Restore Evidence](https://github.com/JSP-IT/restore-evidence)** — Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports.<br>
-  Go · Apache-2.0 · [![Latest release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence?label=release)](https://github.com/JSP-IT/restore-evidence/releases/latest)
-- **[SBOM Release Diff](https://github.com/JSP-IT/sbom-release-diff)** — Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates.<br>
-  Rust · Apache-2.0 · [![Latest release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff?label=release)](https://github.com/JSP-IT/sbom-release-diff/releases/latest)
-- **[Webhook Delivery Kit](https://github.com/JSP-IT/webhook-delivery-kit)** — Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe.<br>
-  C# · Apache-2.0 · [![Latest release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit?label=release)](https://github.com/JSP-IT/webhook-delivery-kit/releases/latest)
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
+| [Integration&nbsp;Contract&nbsp;Tester](https://github.com/JSP-IT/integration-contract-tester) | Local .NET compatibility checks for OpenAPI and JSON Schema API contracts | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester) |
+| [MCP&nbsp;Capability&nbsp;Registry](https://github.com/JSP-IT/mcp-capability-registry) | Local-first MCP server capability inventory and deterministic change comparison | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mcp-capability-registry) |
+| [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
+| [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
+| [Webhook&nbsp;Delivery&nbsp;Kit](https://github.com/JSP-IT/webhook-delivery-kit) | Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit) |
 
 <!-- github-projects:end -->
 
