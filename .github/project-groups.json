@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "title": "🔌 Integration",
+      "summary": "Check API contracts, deliver webhooks reliably and keep track of MCP server capabilities before they reach production integrations.",
+      "repositories": ["integration-contract-tester", "webhook-delivery-kit", "mcp-capability-registry"]
+    },
+    {
+      "title": "🛡️ Security, compliance and continuity",
+      "summary": "Compare configurations with approved baselines and document backup restore tests with verifiable evidence.",
+      "repositories": ["configuration-baseline", "restore-evidence"]
+    },
+    {
+      "title": "🚚 Software delivery",
+      "summary": "Review what changes between releases before shipping them.",
+      "repositories": ["sbom-release-diff"]
+    }
+  ]
+}

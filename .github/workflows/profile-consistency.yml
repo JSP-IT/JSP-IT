@@ -22,11 +22,11 @@ jobs:
   profile-consistency:
     permissions:
       contents: read
-    # Pinned to the commit of tag profile-consistency-v1.6.0 in
+    # Pinned to the commit of tag profile-consistency-v1.7.0 in
     # JSP-IT-Solutions-Group/.github. Update both refs together when upgrading.
-    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency.yml@1064de0c240b9f7e92915b44d989be9951c5f239 # profile-consistency-v1.6.0
+    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency.yml@10a3784586e2fe9383243966b0c628c8be2a6c18 # profile-consistency-v1.7.0
     with:
       counts-profiles: README.md
-      tooling-ref: 1064de0c240b9f7e92915b44d989be9951c5f239
+      tooling-ref: 10a3784586e2fe9383243966b0c628c8be2a6c18
       attempts: 2
       retry-delay-seconds: 30

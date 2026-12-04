@@ -289,19 +289,39 @@ We aim to contribute improvements upstream where appropriate and follow each pro
 
 ### 📂 Published Open-Source Projects
 
-Original projects developed and published by JSP-IT Solutions under their own open-source licences. They are separate from the commercial JSP-Product™ portfolio.
+Original projects developed and published by JSP-IT Solutions under their own open-source licences, grouped by practical use case. They are separate from the commercial JSP-Product™ portfolio and are not JSP-Product™ solutions.
 
 <!-- github-projects:start -->
-<!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync. Edit a description in the repository's About text; edits here are overwritten. -->
+<!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync, grouped by the profile repository's groups file. Edit a description in the repository's About text and a group in the groups file; edits here are overwritten. -->
 
-| Project | Description | Details |
-|---------|-------------|---------|
-| [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
-| [Integration&nbsp;Contract&nbsp;Tester](https://github.com/JSP-IT/integration-contract-tester) | Local .NET compatibility checks for OpenAPI and JSON Schema API contracts | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester) |
-| [MCP&nbsp;Capability&nbsp;Registry](https://github.com/JSP-IT/mcp-capability-registry) | Local-first MCP server capability inventory and deterministic change comparison | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mcp-capability-registry) |
-| [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
-| [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
-| [Webhook&nbsp;Delivery&nbsp;Kit](https://github.com/JSP-IT/webhook-delivery-kit) | Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit) |
+#### 🔌 Integration
+
+Check API contracts, deliver webhooks reliably and keep track of MCP server capabilities before they reach production integrations.
+
+| Project | Purpose | Release |
+|---------|---------|---------|
+| [Integration&nbsp;Contract&nbsp;Tester](https://github.com/JSP-IT/integration-contract-tester) | Local .NET compatibility checks for OpenAPI and JSON Schema API contracts | [v0.1.0](https://github.com/JSP-IT/integration-contract-tester/releases/tag/v0.1.0)<br>C# |
+| [MCP&nbsp;Capability&nbsp;Registry](https://github.com/JSP-IT/mcp-capability-registry) | Local-first MCP server capability inventory and deterministic change comparison | [v0.1.0](https://github.com/JSP-IT/mcp-capability-registry/releases/tag/v0.1.0)<br>TypeScript |
+| [Webhook&nbsp;Delivery&nbsp;Kit](https://github.com/JSP-IT/webhook-delivery-kit) | Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe | [v0.1.0](https://github.com/JSP-IT/webhook-delivery-kit/releases/tag/v0.1.0)<br>C# |
+
+#### 🛡️ Security, compliance and continuity
+
+Compare configurations with approved baselines and document backup restore tests with verifiable evidence.
+
+| Project | Purpose | Release |
+|---------|---------|---------|
+| [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | [v0.1.0](https://github.com/JSP-IT/configuration-baseline/releases/tag/v0.1.0)<br>Go |
+| [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | [v0.1.0](https://github.com/JSP-IT/restore-evidence/releases/tag/v0.1.0)<br>Go |
+
+#### 🚚 Software delivery
+
+Review what changes between releases before shipping them.
+
+| Project | Purpose | Release |
+|---------|---------|---------|
+| [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | [v0.1.0](https://github.com/JSP-IT/sbom-release-diff/releases/tag/v0.1.0)<br>Rust |
+
+Forks and archived repositories are not listed.
 
 <!-- github-projects:end -->
 
