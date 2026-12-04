@@ -30,9 +30,9 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    # Pinned to the commit of tag profile-consistency-v1.7.0 in
+    # Pinned to the commit of tag profile-consistency-v1.7.1 in
     # JSP-IT-Solutions-Group/.github. Update both refs together when upgrading.
-    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency-sync.yml@10a3784586e2fe9383243966b0c628c8be2a6c18 # profile-consistency-v1.7.0
+    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency-sync.yml@bb76ba3638205270520a617a9f9382595ef22114 # profile-consistency-v1.7.1
     with:
       profile-path: README.md
       # Also sync the "Published Open-Source Projects" list from JSP-IT's public repositories.
@@ -40,7 +40,7 @@ jobs:
       projects-format: grouped
       # Use-case groups for the project list; repositories not named here are still listed.
       projects-groups: .github/project-groups.json
-      tooling-ref: 10a3784586e2fe9383243966b0c628c8be2a6c18
+      tooling-ref: bb76ba3638205270520a617a9f9382595ef22114
       # Retries within one run reuse the same runner, so keep them short;
       # the extra scheduled runs above give the real second chances.
       attempts: 2
