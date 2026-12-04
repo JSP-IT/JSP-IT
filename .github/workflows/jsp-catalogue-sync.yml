@@ -45,3 +45,25 @@ jobs:
       # the extra scheduled runs above give the real second chances.
       attempts: 2
       retry-delay-seconds: 30
+
+  # The sync pull request only changes the generated catalogue and project
+  # blocks, so it is merged automatically.
+  auto-merge:
+    name: Merge the sync pull request
+    needs: sync
+    if: needs.sync.outputs.changed == 'true' && needs.sync.outputs.pull-request != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Merge (squash), or enable auto-merge if checks are still pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ needs.sync.outputs.pull-request }}
+        run: |
+          set -euo pipefail
+          if ! gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --squash; then
+            gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --auto --squash
+          fi
