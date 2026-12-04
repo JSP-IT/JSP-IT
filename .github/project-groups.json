@@ -3,13 +3,13 @@
   "groups": [
     {
       "title": "🔌 Integration",
-      "summary": "Check API contracts, deliver webhooks reliably and keep track of MCP server capabilities before they reach production integrations.",
-      "repositories": ["integration-contract-tester", "webhook-delivery-kit", "mcp-capability-registry"]
+      "summary": "Check API contracts, validate payloads against their schemas, test field mappings, deliver webhooks reliably and keep track of MCP server capabilities before they reach production integrations.",
+      "repositories": ["integration-contract-tester", "integration-payload-validator", "integration-mapping-testkit", "webhook-delivery-kit", "mcp-capability-registry"]
     },
     {
       "title": "🛡️ Security, compliance and continuity",
-      "summary": "Compare configurations with approved baselines and document backup restore tests with verifiable evidence.",
-      "repositories": ["configuration-baseline", "restore-evidence"]
+      "summary": "Compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
+      "repositories": ["configuration-baseline", "restore-evidence", "data-retention-auditor"]
     },
     {
       "title": "🚚 Software delivery",
