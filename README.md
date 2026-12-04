@@ -301,6 +301,7 @@ Check API contracts, validate payloads against their schemas, test field mapping
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Integration&nbsp;Contract&nbsp;Tester](https://github.com/JSP-IT/integration-contract-tester) | Local .NET compatibility checks for OpenAPI and JSON Schema API contracts | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester) |
+| [Integration&nbsp;Mapping&nbsp;Testkit](https://github.com/JSP-IT/integration-mapping-testkit) | Kotlin/JVM test toolkit for deterministic validation of declarative integration field mappings, with readable diffs and JUnit XML output | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-mapping-testkit) |
 | [Integration&nbsp;Payload&nbsp;Validator](https://github.com/JSP-IT/integration-payload-validator) | Validate explicitly supplied JSON and XML integration payloads against JSON Schema and XSD: .NET library and CLI with structured, redacted reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-payload-validator) |
 | [MCP&nbsp;Capability&nbsp;Registry](https://github.com/JSP-IT/mcp-capability-registry) | Local-first MCP server capability inventory and deterministic change comparison | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mcp-capability-registry) |
 | [Webhook&nbsp;Delivery&nbsp;Kit](https://github.com/JSP-IT/webhook-delivery-kit) | Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit) |
@@ -312,6 +313,7 @@ Compare configurations with approved baselines, document backup restore tests wi
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
+| [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
 | [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
 
 #### 🚚 Software delivery
@@ -321,13 +323,6 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
-
-#### In development
-
-Public repositories with an open-source licence but no published release yet. They are work in progress and not ready for production use.
-
-- [Data Retention Auditor](https://github.com/JSP-IT/data-retention-auditor): Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports
-- [Integration Mapping Testkit](https://github.com/JSP-IT/integration-mapping-testkit): Kotlin/JVM test toolkit for deterministic validation of declarative integration field mappings, with readable diffs and JUnit XML output
 
 Forks and archived repositories are not listed.
 
