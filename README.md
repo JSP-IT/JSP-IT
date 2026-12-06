@@ -23,7 +23,7 @@ JSP-IT Solutions Oy is a Finland-based software and IT services company combinin
 
 ## 📦 JSP-Product™ — Business Software Solutions
 
-Our JSP-Product™ portfolio currently includes **102 software solutions** across **15 solution groups**.
+Our JSP-Product™ portfolio currently includes **105 software solutions** across **15 solution groups**.
 
 The portfolio covers a wide range of business needs, including:
 
@@ -175,12 +175,13 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Sales and customer relations</b> · 9 solutions</summary>
+<summary><b>Sales and customer relations</b> · 10 solutions</summary>
 
 - [JSP-Ecommerce™](https://jsp-it.com/products_show?type=products_ecommerce): Online sales for products and orders
 - [JSP-AppointmentBooking™](https://jsp-it.com/products_show?type=products_appointmentbooking): Booking for appointments, services and resources
 - [JSP-Signature™](https://jsp-it.com/products_show?type=products_signature): Electronic signing of documents
 - [JSP-CRM™](https://jsp-it.com/products_show?type=products_crm): Customers, sales and communication history
+- [JSP-QuotationCalculator™](https://jsp-it.com/products_show?type=products_quotationcalculator): Quotations with the right prices and margins
 - [JSP-ProductInformation™](https://jsp-it.com/products_show?type=products_productinformation): Consistent product data for every sales channel
 - [JSP-PointOfSale™](https://jsp-it.com/products_show?type=products_pointofsale): Till sales and receipts at the counter
 - [JSP-RestaurantOrders™](https://jsp-it.com/products_show?type=products_restaurantorders): Online orders and table bookings for restaurants
@@ -208,11 +209,12 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Finance and contracts</b> · 4 solutions</summary>
+<summary><b>Finance and contracts</b> · 5 solutions</summary>
 
 - [JSP-Billing™](https://jsp-it.com/products_show?type=products_billing): Invoice creation, delivery and tracking
 - [JSP-ExpenseManagement™](https://jsp-it.com/products_show?type=products_expensemanagement): Receipt and business expense processing
 - [JSP-ContractManagement™](https://jsp-it.com/products_show?type=products_contractmanagement): Contract, deadline and responsibility management
+- [JSP-ContractReminder™](https://jsp-it.com/products_show?type=products_contractreminder): Contract deadlines as email reminders
 - [JSP-SubscriptionManagement™](https://jsp-it.com/products_show?type=products_subscriptionmanagement): Service subscriptions and recurring billing
 
 [View this group in the catalogue →](https://jsp-it.com/products_jsp_overview?category=finance)
@@ -252,7 +254,7 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Communication and collaboration</b> · 9 solutions</summary>
+<summary><b>Communication and collaboration</b> · 10 solutions</summary>
 
 - [JSP-Intranet™](https://jsp-it.com/products_show?type=products_intranet): Internal communication and information sharing
 - [JSP-TeamChat™](https://jsp-it.com/products_show?type=products_teamchat): Team messages and discussion management
@@ -261,6 +263,7 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 - [JSP-VideoService™](https://jsp-it.com/products_show?type=products_videoservice): Video publishing, channels, and live streaming
 - [JSP-EmailService™](https://jsp-it.com/products_show?type=products_emailservice): Own email, calendars, and contacts
 - [JSP-DecisionMaking™](https://jsp-it.com/products_show?type=products_decisionmaking): Traceable decisions and votes
+- [JSP-MeetingMinutes™](https://jsp-it.com/products_show?type=products_meetingminutes): Meeting minutes and action-item follow-up
 - [JSP-MemberRegistry™](https://jsp-it.com/products_show?type=products_memberregistry): Memberships, roles, and member communication
 - [JSP-PhoneSystem™](https://jsp-it.com/products_show?type=products_phonesystem): Extensions, call queues, and voicemail
 
@@ -323,6 +326,23 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
+
+#### Other published projects
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Vue + IndexedDB, data stays in your browser. | JavaScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
+| [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
+| [Contract&nbsp;Reminder](https://github.com/JSP-IT/contract-reminder) | Lightweight contract deadline and renewal management for small businesses: notice periods, automatic renewals, reminders, calendar and CSV export | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/contract-reminder) |
+| [CSV&nbsp;Excel&nbsp;Toolbox](https://github.com/JSP-IT/csv-excel-toolbox) | Desktop app to clean, merge, convert and split CSV files and Excel workbooks: steps with live preview, presets, CSV/XLSX export. Windows, macOS, Linux. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/csv-excel-toolbox) |
+| [Document&nbsp;Expiry&nbsp;Tracker](https://github.com/JSP-IT/document-expiry-tracker) | Self-hosted tracker for expiring certificates, permits, inspections and insurance documents: statuses, email reminders, renewal history, CSV and PDF reports. Go, htmx and SQLite; Finnish and English. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-expiry-tracker) |
+| [Employee&nbsp;Onboarding](https://github.com/JSP-IT/employee-onboarding) | Self-hosted employee onboarding planner: templates, task owners and deadlines, progress tracking, employee confirmations and PDF completion reports. Laravel, SQLite/PostgreSQL, Docker. Finnish and English. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/employee-onboarding) |
+| [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
+| [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
+| [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
+| [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists in the browser: categories, VAT, CSV import, templates, live preview and PDF export. Data stays on your device. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
+| [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
+| [Stock&nbsp;Counter](https://github.com/JSP-IT/stock-counter) | Offline Android app for stock counts: import product lists from CSV, scan barcodes, count and export a discrepancy report. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/stock-counter) |
 
 Forks and archived repositories are not listed.
 
