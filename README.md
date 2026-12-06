@@ -297,6 +297,46 @@ Original projects developed and published by JSP-IT Solutions under their own op
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync, grouped by the profile repository's groups file. Edit a description in the repository's About text and a group in the groups file; edits here are overwritten. -->
 
+#### 📅 Planning, meetings and bookings
+
+Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, and book meeting rooms, desks and shared resources.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Vue + IndexedDB, data stays in your browser. | JavaScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
+| [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
+| [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
+| [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
+
+#### 📄 Contracts, documents and people
+
+Get reminded before contracts renew or notice periods end, track expiring certificates, permits and inspections, and guide new employees through a planned onboarding.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Contract&nbsp;Reminder](https://github.com/JSP-IT/contract-reminder) | Lightweight contract deadline and renewal management for small businesses: notice periods, automatic renewals, reminders, calendar and CSV export | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/contract-reminder) |
+| [Document&nbsp;Expiry&nbsp;Tracker](https://github.com/JSP-IT/document-expiry-tracker) | Self-hosted tracker for expiring certificates, permits, inspections and insurance documents: statuses, email reminders, renewal history, CSV and PDF reports. Go, htmx and SQLite; Finnish and English. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-expiry-tracker) |
+| [Employee&nbsp;Onboarding](https://github.com/JSP-IT/employee-onboarding) | Self-hosted employee onboarding planner: templates, task owners and deadlines, progress tracking, employee confirmations and PDF completion reports. Laravel, SQLite/PostgreSQL, Docker. Finnish and English. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/employee-onboarding) |
+
+#### 💶 Sales and finance
+
+Price quotations with margins, discounts and VAT, publish branded price lists and work out expenses, operating costs and break-even points.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
+| [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists in the browser: categories, VAT, CSV import, templates, live preview and PDF export. Data stays on your device. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
+| [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
+
+#### 📦 Data and inventory
+
+Clean, merge and convert CSV files and Excel workbooks, and count stock offline on Android by scanning barcodes.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [CSV&nbsp;Excel&nbsp;Toolbox](https://github.com/JSP-IT/csv-excel-toolbox) | Desktop app to clean, merge, convert and split CSV files and Excel workbooks: steps with live preview, presets, CSV/XLSX export. Windows, macOS, Linux. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/csv-excel-toolbox) |
+| [Stock&nbsp;Counter](https://github.com/JSP-IT/stock-counter) | Offline Android app for stock counts: import product lists from CSV, scan barcodes, count and export a discrepancy report. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/stock-counter) |
+
 #### 🔌 Integration
 
 Check API contracts, validate payloads against their schemas, test field mappings, deliver webhooks reliably and keep track of MCP server capabilities before they reach production integrations.
@@ -326,23 +366,6 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
-
-#### Other published projects
-
-| Project | Description | Details |
-|---------|-------------|---------|
-| [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Vue + IndexedDB, data stays in your browser. | JavaScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
-| [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
-| [Contract&nbsp;Reminder](https://github.com/JSP-IT/contract-reminder) | Lightweight contract deadline and renewal management for small businesses: notice periods, automatic renewals, reminders, calendar and CSV export | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/contract-reminder) |
-| [CSV&nbsp;Excel&nbsp;Toolbox](https://github.com/JSP-IT/csv-excel-toolbox) | Desktop app to clean, merge, convert and split CSV files and Excel workbooks: steps with live preview, presets, CSV/XLSX export. Windows, macOS, Linux. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/csv-excel-toolbox) |
-| [Document&nbsp;Expiry&nbsp;Tracker](https://github.com/JSP-IT/document-expiry-tracker) | Self-hosted tracker for expiring certificates, permits, inspections and insurance documents: statuses, email reminders, renewal history, CSV and PDF reports. Go, htmx and SQLite; Finnish and English. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-expiry-tracker) |
-| [Employee&nbsp;Onboarding](https://github.com/JSP-IT/employee-onboarding) | Self-hosted employee onboarding planner: templates, task owners and deadlines, progress tracking, employee confirmations and PDF completion reports. Laravel, SQLite/PostgreSQL, Docker. Finnish and English. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/employee-onboarding) |
-| [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
-| [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
-| [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
-| [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists in the browser: categories, VAT, CSV import, templates, live preview and PDF export. Data stays on your device. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
-| [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
-| [Stock&nbsp;Counter](https://github.com/JSP-IT/stock-counter) | Offline Android app for stock counts: import product lists from CSV, scan barcodes, count and export a discrepancy report. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/stock-counter) |
 
 Forks and archived repositories are not listed.
 
