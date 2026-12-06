@@ -2,6 +2,26 @@
   "version": 1,
   "groups": [
     {
+      "title": "📅 Planning, meetings and bookings",
+      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, and book meeting rooms, desks and shared resources.",
+      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking"]
+    },
+    {
+      "title": "📄 Contracts, documents and people",
+      "summary": "Get reminded before contracts renew or notice periods end, track expiring certificates, permits and inspections, and guide new employees through a planned onboarding.",
+      "repositories": ["contract-reminder", "document-expiry-tracker", "employee-onboarding"]
+    },
+    {
+      "title": "💶 Sales and finance",
+      "summary": "Price quotations with margins, discounts and VAT, publish branded price lists and work out expenses, operating costs and break-even points.",
+      "repositories": ["quotation-calculator", "price-list-builder", "expense-calculator"]
+    },
+    {
+      "title": "📦 Data and inventory",
+      "summary": "Clean, merge and convert CSV files and Excel workbooks, and count stock offline on Android by scanning barcodes.",
+      "repositories": ["csv-excel-toolbox", "stock-counter"]
+    },
+    {
       "title": "🔌 Integration",
       "summary": "Check API contracts, validate payloads against their schemas, test field mappings, deliver webhooks reliably and keep track of MCP server capabilities before they reach production integrations.",
       "repositories": ["integration-contract-tester", "integration-payload-validator", "integration-mapping-testkit", "webhook-delivery-kit", "mcp-capability-registry"]
@@ -15,6 +35,11 @@
       "title": "🚚 Software delivery",
       "summary": "Review what changes between releases before shipping them.",
       "repositories": ["sbom-release-diff"]
+    },
+    {
+      "title": "💼 More JSP-IT software",
+      "summary": "Newer JSP-IT apps for everyday business work that have not been placed in a category yet.",
+      "topics": ["jsp-it-software"]
     }
   ]
 }
