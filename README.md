@@ -23,7 +23,7 @@ JSP-IT Solutions Oy is a Finland-based software and IT services company combinin
 
 ## 📦 JSP-Product™ — Business Software Solutions
 
-Our JSP-Product™ portfolio currently includes **105 software solutions** across **15 solution groups**.
+Our JSP-Product™ portfolio currently includes **114 software solutions** across **15 solution groups**.
 
 The portfolio covers a wide range of business needs, including:
 
@@ -77,11 +77,12 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Data and reporting</b> · 6 solutions</summary>
+<summary><b>Data and reporting</b> · 7 solutions</summary>
 
 - [JSP-Reporting™](https://jsp-it.com/products_show?type=products_reporting): Reports and metrics for decision-making
 - [JSP-WebAnalytics™](https://jsp-it.com/products_show?type=products_webanalytics): Website visitor and traffic analytics
 - [JSP-Database™](https://jsp-it.com/products_show?type=products_database): Browser-based structured data management
+- [JSP-SpreadsheetToolbox™](https://jsp-it.com/products_show?type=products_spreadsheettoolbox): CSV and Excel files fixed with repeatable steps
 - [JSP-DataCatalogue™](https://jsp-it.com/products_show?type=products_datacatalog): Data discovery, lineage, and quality management
 - [JSP-Geospatial™](https://jsp-it.com/products_show?type=products_geospatial): Map layers, access rights, and geospatial APIs
 - [JSP-LifeCycleAssessment™](https://jsp-it.com/products_show?type=products_lifecycleassessment): Product life cycle environmental impacts
@@ -91,10 +92,11 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Documents and information management</b> · 8 solutions</summary>
+<summary><b>Documents and information management</b> · 9 solutions</summary>
 
 - [JSP-Cloud™](https://jsp-it.com/products_show?type=products_owncloud): Secure file sharing and synchronisation
 - [JSP-DocumentManagement™](https://jsp-it.com/products_show?type=products_documentmanagement): Document classification, search and versioning
+- [JSP-DocumentExpiryTracker™](https://jsp-it.com/products_show?type=products_documentexpirytracker): Expiring permits and cards reminded in time
 - [JSP-Forms™](https://jsp-it.com/products_show?type=products_forms): Digital forms, surveys and submissions
 - [JSP-KnowledgeBase™](https://jsp-it.com/products_show?type=products_knowledgebase): Guidance and organisational knowledge management
 - [JSP-PDF™](https://jsp-it.com/products_show?type=products_pdf): PDF document editing and management
@@ -107,9 +109,10 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Procurement and inventory</b> · 3 solutions</summary>
+<summary><b>Procurement and inventory</b> · 4 solutions</summary>
 
 - [JSP-Inventory™](https://jsp-it.com/products_show?type=products_inventory): Stock level, location and transaction management
+- [JSP-StockCounter™](https://jsp-it.com/products_show?type=products_stockcounter): Stock counts on a phone with instant discrepancies
 - [JSP-AssetManagement™](https://jsp-it.com/products_show?type=products_assetmanagement): Equipment, asset and responsibility management
 - [JSP-Procurement™](https://jsp-it.com/products_show?type=products_procurement): Purchase need, order and approval management
 
@@ -118,11 +121,12 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>HR and workforce</b> · 4 solutions</summary>
+<summary><b>HR and workforce</b> · 5 solutions</summary>
 
 - [JSP-HR™](https://jsp-it.com/products_show?type=products_hr): Employee and employment information management
 - [JSP-Recruitment™](https://jsp-it.com/products_show?type=products_recruitment): Recruitment stages and applicant management
 - [JSP-Training™](https://jsp-it.com/products_show?type=products_training): Training, tasks, and completion management
+- [JSP-EmployeeOnboarding™](https://jsp-it.com/products_show?type=products_employeeonboarding): Onboarding tasks, owners and confirmations
 - [JSP-ShiftPlanning™](https://jsp-it.com/products_show?type=products_shiftplanning): Shift, availability, and staffing planning
 
 [View this group in the catalogue →](https://jsp-it.com/products_jsp_overview?category=hr)
@@ -175,7 +179,7 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Sales and customer relations</b> · 10 solutions</summary>
+<summary><b>Sales and customer relations</b> · 11 solutions</summary>
 
 - [JSP-Ecommerce™](https://jsp-it.com/products_show?type=products_ecommerce): Online sales for products and orders
 - [JSP-AppointmentBooking™](https://jsp-it.com/products_show?type=products_appointmentbooking): Booking for appointments, services and resources
@@ -183,6 +187,7 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 - [JSP-CRM™](https://jsp-it.com/products_show?type=products_crm): Customers, sales and communication history
 - [JSP-QuotationCalculator™](https://jsp-it.com/products_show?type=products_quotationcalculator): Quotations with the right prices and margins
 - [JSP-ProductInformation™](https://jsp-it.com/products_show?type=products_productinformation): Consistent product data for every sales channel
+- [JSP-PriceListBuilder™](https://jsp-it.com/products_show?type=products_pricelistbuilder): Polished price lists with the right VAT prices
 - [JSP-PointOfSale™](https://jsp-it.com/products_show?type=products_pointofsale): Till sales and receipts at the counter
 - [JSP-RestaurantOrders™](https://jsp-it.com/products_show?type=products_restaurantorders): Online orders and table bookings for restaurants
 - [JSP-AccommodationBooking™](https://jsp-it.com/products_show?type=products_accommodationbooking): Room bookings, availability, and rates
@@ -193,14 +198,17 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Projects and service delivery</b> · 8 solutions</summary>
+<summary><b>Projects and service delivery</b> · 11 solutions</summary>
 
 - [JSP-TimeTracker™](https://jsp-it.com/products_show?type=products_timetrack): Working time and billable work tracking
 - [JSP-ProjectManagement™](https://jsp-it.com/products_show?type=products_projectmanagement): Project, task and resource management
+- [JSP-BusinessCalendar™](https://jsp-it.com/products_show?type=products_businesscalendar): The year’s deadlines on one planning wheel
 - [JSP-FieldService™](https://jsp-it.com/products_show?type=products_fieldservice): Mobile workforce coordination and reporting
 - [JSP-Maintenance™](https://jsp-it.com/products_show?type=products_maintenance): Maintenance, asset and service history management
+- [JSP-BusinessChecklists™](https://jsp-it.com/products_show?type=products_businesschecklists): Recurring routines as scheduled checklists
 - [JSP-FleetTracking™](https://jsp-it.com/products_show?type=products_fleettracking): Vehicle and machine locations on a map
 - [JSP-ResourceBooking™](https://jsp-it.com/products_show?type=products_resourcebooking): Booking rooms, vehicles, and equipment
+- [JSP-OfficeBooking™](https://jsp-it.com/products_show?type=products_officebooking): Meeting rooms and desks booked in one click
 - [JSP-RoutePlanning™](https://jsp-it.com/products_show?type=products_routeplanning): Driving order for visits and deliveries
 - [JSP-DeliveryManagement™](https://jsp-it.com/products_show?type=products_deliverymanagement): Delivery orders and proof of delivery
 
@@ -209,10 +217,11 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Finance and contracts</b> · 5 solutions</summary>
+<summary><b>Finance and contracts</b> · 6 solutions</summary>
 
 - [JSP-Billing™](https://jsp-it.com/products_show?type=products_billing): Invoice creation, delivery and tracking
 - [JSP-ExpenseManagement™](https://jsp-it.com/products_show?type=products_expensemanagement): Receipt and business expense processing
+- [JSP-ExpenseCalculator™](https://jsp-it.com/products_show?type=products_expensecalculator): Costs, break-even point and scenarios
 - [JSP-ContractManagement™](https://jsp-it.com/products_show?type=products_contractmanagement): Contract, deadline and responsibility management
 - [JSP-ContractReminder™](https://jsp-it.com/products_show?type=products_contractreminder): Contract deadlines as email reminders
 - [JSP-SubscriptionManagement™](https://jsp-it.com/products_show?type=products_subscriptionmanagement): Service subscriptions and recurring billing
@@ -366,6 +375,14 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
+
+#### 💼 More JSP-IT software
+
+Newer JSP-IT apps for everyday business work that have not been placed in a category yet.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Jsp&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | The JSP-IT business apps as one self-hosted suite: single sign-on with Keycloak, a shared dashboard and one Docker Compose setup | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
 Forks and archived repositories are not listed.
 
