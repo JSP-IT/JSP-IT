@@ -306,13 +306,21 @@ Original projects developed and published by JSP-IT Solutions under their own op
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync, grouped by the profile repository's groups file. Edit a description in the repository's About text and a group in the groups file; edits here are overwritten. -->
 
+#### 🧩 JSP-IT Business Suite
+
+Our flagship: nine of the JSP-IT apps listed below, working together as one self-hosted suite for small and medium-sized organizations. People sign in once with Keycloak, and one dashboard shows each app's key numbers and a Today list of their deadlines, meetings, bookings and tasks from every app, always with their own permissions. Groups give everyone the right role in every app, an administrator can fill all apps with example data with one button, and one Docker Compose setup runs it all on your own server with automatic HTTPS. The apps in the suite are Business Calendar, Business Checklists, Meeting Minutes, Office Booking, Contract Reminder, Document Expiry Tracker, Employee Onboarding, Quotation Calculator and Price List Builder; each of them also works on its own.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [JSP-IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | The JSP-IT business apps as one self-hosted suite: single sign-on with Keycloak, a shared dashboard and one Docker Compose setup | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
+
 #### 📅 Planning, meetings and bookings
 
 Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, and book meeting rooms, desks and shared resources.
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Vue + IndexedDB, data stays in your browser. | JavaScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
+| [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
 | [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
 | [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
 | [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
@@ -334,7 +342,7 @@ Price quotations with margins, discounts and VAT, publish branded price lists an
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
-| [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists in the browser: categories, VAT, CSV import, templates, live preview and PDF export. Data stays on your device. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
+| [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists: categories, VAT, CSV import, templates, live preview and PDF export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
 | [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
 
 #### 📦 Data and inventory
@@ -375,14 +383,6 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
-
-#### 💼 More JSP-IT software
-
-Newer JSP-IT apps for everyday business work that have not been placed in a category yet.
-
-| Project | Description | Details |
-|---------|-------------|---------|
-| [Jsp&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | The JSP-IT business apps as one self-hosted suite: single sign-on with Keycloak, a shared dashboard and one Docker Compose setup | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
 Forks and archived repositories are not listed.
 
