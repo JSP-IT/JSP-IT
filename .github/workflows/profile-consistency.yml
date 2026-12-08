@@ -24,9 +24,9 @@ jobs:
       contents: read
     # Pinned to the commit of tag profile-consistency-v1.9.0 in
     # JSP-IT-Solutions-Group/.github. Update both refs together when upgrading.
-    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency.yml@53461b1fb63f25b2ea015531397343fe3af1c7db # profile-consistency-v1.9.0
+    uses: JSP-IT-Solutions-Group/.github/.github/workflows/profile-consistency.yml@59492476037b10c1cae45dbb2c96ea7b227f2bf0 # profile-consistency-v1.10.0
     with:
       counts-profiles: README.md
-      tooling-ref: 53461b1fb63f25b2ea015531397343fe3af1c7db
+      tooling-ref: 59492476037b10c1cae45dbb2c96ea7b227f2bf0
       attempts: 2
       retry-delay-seconds: 30
