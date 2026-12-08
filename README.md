@@ -308,11 +308,15 @@ Original projects developed and published by JSP-IT Solutions under their own op
 
 #### 🧩 JSP-IT Business Suite
 
-Our flagship: nine of the JSP-IT apps listed below, working together as one self-hosted suite for small and medium-sized organizations. People sign in once with Keycloak, and one dashboard shows each app's key numbers and a Today list of their deadlines, meetings, bookings and tasks from every app, with their own permissions. Everyone can subscribe to it in Outlook, Google Calendar or Apple Calendar. The apps work together: the business calendar shows every app's deadlines, quotations take products from the price lists and meeting action items become tasks. Groups give everyone the right role in every app, an administrator fills all apps with example data with one button, and one Docker Compose setup runs it all on your own server with automatic HTTPS. The apps are Business Calendar, Business Checklists, Meeting Minutes, Office Booking, Contract Reminder, Document Expiry Tracker, Employee Onboarding, Quotation Calculator and Price List Builder; each of them also works on its own.
+Our flagship: nine of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations. People sign in once with Keycloak, and one dashboard shows each app's key numbers and a Today list of their deadlines, meetings, bookings and tasks from every app, with their own permissions. Everyone can subscribe to it in Outlook, Google Calendar or Apple Calendar.
+
+The apps work together: the business calendar shows every app's deadlines, quotations take products from the price lists and meeting action items become tasks. Groups give everyone the right role in every app, and one Docker Compose setup runs it all on your own server. The apps are Business Calendar, Business Checklists, Meeting Minutes, Office Booking, Contract Reminder, Document Expiry Tracker, Employee Onboarding, Quotation Calculator and Price List Builder; each of them also works on its own.
+
+Try it with realistic example data to see what it is all about: one button fills every app, another removes it.
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [JSP-IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Nine JSP-IT business apps as one self-hosted suite: business calendar, checklists, meeting minutes, office booking, contracts, expiring documents, onboarding, quotations and price lists. Single sign-on with Keycloak, a shared dashboard of everyone's day and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
+| [JSP&#8209;IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Nine JSP-IT business apps as one self-hosted suite: business calendar, checklists, meeting minutes, office booking, contracts, expiring documents, onboarding, quotations and price lists. Single sign-on with Keycloak, a shared dashboard of everyone's day and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
 #### 📅 Planning, meetings and bookings
 
