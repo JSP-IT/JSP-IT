@@ -312,7 +312,7 @@ Our flagship: nine of the JSP-IT apps listed below, working together as one self
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [JSP-IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | The JSP-IT business apps as one self-hosted suite: single sign-on with Keycloak, a shared dashboard and one Docker Compose setup | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
+| [JSP-IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Nine JSP-IT business apps as one self-hosted suite: business calendar, checklists, meeting minutes, office booking, contracts, expiring documents, onboarding, quotations and price lists. Single sign-on with Keycloak, a shared dashboard of everyone's day and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
 #### 📅 Planning, meetings and bookings
 
@@ -322,7 +322,7 @@ Plan the business year on a shared calendar, run recurring routines from checkli
 |---------|-------------|---------|
 | [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
 | [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
-| [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
+| [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
 | [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
 
 #### 📄 Contracts, documents and people
@@ -331,7 +331,7 @@ Get reminded before contracts renew or notice periods end, track expiring certif
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [Contract&nbsp;Reminder](https://github.com/JSP-IT/contract-reminder) | Lightweight contract deadline and renewal management for small businesses: notice periods, automatic renewals, reminders, calendar and CSV export | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/contract-reminder) |
+| [Contract&nbsp;Reminder](https://github.com/JSP-IT/contract-reminder) | Lightweight contract deadline and renewal management for small businesses: notice periods, automatic renewals, reminders, calendar and CSV export. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/contract-reminder) |
 | [Document&nbsp;Expiry&nbsp;Tracker](https://github.com/JSP-IT/document-expiry-tracker) | Self-hosted tracker for expiring certificates, permits, inspections and insurance documents: statuses, email reminders, renewal history, CSV and PDF reports. Go, htmx and SQLite; Finnish and English. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-expiry-tracker) |
 | [Employee&nbsp;Onboarding](https://github.com/JSP-IT/employee-onboarding) | Self-hosted employee onboarding planner: templates, task owners and deadlines, progress tracking, employee confirmations and PDF completion reports. Laravel, SQLite/PostgreSQL, Docker. Finnish and English. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/employee-onboarding) |
 
@@ -343,7 +343,7 @@ Price quotations with margins, discounts and VAT, publish branded price lists an
 |---------|-------------|---------|
 | [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
 | [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists: categories, VAT, CSV import, templates, live preview and PDF export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
-| [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
+| [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
 
 #### 📦 Data and inventory
 
@@ -360,11 +360,11 @@ Check API contracts, validate payloads against their schemas, test field mapping
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [Integration&nbsp;Contract&nbsp;Tester](https://github.com/JSP-IT/integration-contract-tester) | Local .NET compatibility checks for OpenAPI and JSON Schema API contracts | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester) |
-| [Integration&nbsp;Mapping&nbsp;Testkit](https://github.com/JSP-IT/integration-mapping-testkit) | Kotlin/JVM test toolkit for deterministic validation of declarative integration field mappings, with readable diffs and JUnit XML output | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-mapping-testkit) |
-| [Integration&nbsp;Payload&nbsp;Validator](https://github.com/JSP-IT/integration-payload-validator) | Validate explicitly supplied JSON and XML integration payloads against JSON Schema and XSD: .NET library and CLI with structured, redacted reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-payload-validator) |
-| [MCP&nbsp;Capability&nbsp;Registry](https://github.com/JSP-IT/mcp-capability-registry) | Local-first MCP server capability inventory and deterministic change comparison | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mcp-capability-registry) |
-| [Webhook&nbsp;Delivery&nbsp;Kit](https://github.com/JSP-IT/webhook-delivery-kit) | Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit) |
+| [Integration&nbsp;Contract&nbsp;Tester](https://github.com/JSP-IT/integration-contract-tester) | Local .NET compatibility checks for OpenAPI and JSON Schema API contracts. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-contract-tester) |
+| [Integration&nbsp;Mapping&nbsp;Testkit](https://github.com/JSP-IT/integration-mapping-testkit) | Kotlin/JVM test toolkit for deterministic validation of declarative integration field mappings, with readable diffs and JUnit XML output. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-mapping-testkit) |
+| [Integration&nbsp;Payload&nbsp;Validator](https://github.com/JSP-IT/integration-payload-validator) | Validate explicitly supplied JSON and XML integration payloads against JSON Schema and XSD: .NET library and CLI with structured, redacted reports. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/integration-payload-validator) |
+| [MCP&nbsp;Capability&nbsp;Registry](https://github.com/JSP-IT/mcp-capability-registry) | Local-first MCP server capability inventory and deterministic change comparison. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mcp-capability-registry) |
+| [Webhook&nbsp;Delivery&nbsp;Kit](https://github.com/JSP-IT/webhook-delivery-kit) | Embeddable .NET library for reliable outbound webhook delivery: at-least-once, signed, bounded retries, SSRF-safe. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/webhook-delivery-kit) |
 
 #### 🛡️ Security, compliance and continuity
 
@@ -373,7 +373,7 @@ Compare configurations with approved baselines, document backup restore tests wi
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
-| [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
+| [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
 | [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
 
 #### 🚚 Software delivery
@@ -382,7 +382,7 @@ Review what changes between releases before shipping them.
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
+| [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
 
 Forks and archived repositories are not listed.
 
