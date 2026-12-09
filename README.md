@@ -301,7 +301,7 @@ We aim to contribute improvements upstream where appropriate and follow each pro
 
 ### 📂 Published Open-Source Projects
 
-Original projects developed and published by JSP-IT Solutions under their own open-source licences, grouped by practical use case. They are separate from the commercial JSP-Product™ portfolio and are not JSP-Product™ solutions.
+Original projects developed and published by JSP-IT Solutions as open source under standard licences (MIT or Apache 2.0), grouped by practical use case. Many of them are also offered as JSP-Product™ solutions, such as JSP-ContractReminder™ and JSP-OfficeBooking™: the code here is the open-source edition, free to use under its licence.
 
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync, grouped by the profile repository's groups file. Edit a description in the repository's About text and a group in the groups file; edits here are overwritten. -->
