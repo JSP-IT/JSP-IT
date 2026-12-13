@@ -308,24 +308,25 @@ Original projects developed and published by JSP-IT Solutions as open source und
 
 #### 🧩 JSP-IT Business Suite
 
-Our flagship: nine of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations. People sign in once with Keycloak, and one dashboard shows each app's key numbers and a Today list of their deadlines, meetings, bookings and tasks from every app, with their own permissions. Everyone can subscribe to it in Outlook, Google Calendar or Apple Calendar.
+Our flagship: twelve of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus three desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.
 
-The apps work together: the business calendar shows every app's deadlines, quotations take products from the price lists and meeting action items become tasks. Groups give everyone the right role in every app, and one Docker Compose setup runs it all on your own server. The apps are Business Calendar, Business Checklists, Meeting Minutes, Office Booking, Contract Reminder, Document Expiry Tracker, Employee Onboarding, Quotation Calculator and Price List Builder; each of them also works on its own.
+The apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.
 
-Try it with realistic example data to see what it is all about: one button fills every app, another removes it.
+Try it with realistic example data: one button fills every app, another removes it.
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [JSP&#8209;IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Nine JSP-IT business apps as one self-hosted suite: business calendar, checklists, meeting minutes, office booking, contracts, expiring documents, onboarding, quotations and price lists. Single sign-on with Keycloak, a shared dashboard of everyone's day and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
+| [JSP&#8209;IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Twelve JSP-IT business apps as one self-hosted suite: calendar, checklists, meeting minutes, booking, contracts, expiring documents, onboarding, quotations, price lists, equipment lending, handovers and cash flow, working together. Single sign-on with Keycloak, a shared dashboard, app downloads and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
-#### 📅 Planning, meetings and bookings
+#### 📅 Planning, meetings and daily work
 
-Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, and book meeting rooms, desks and shared resources.
+Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, and hand over shifts in writing.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
 | [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
+| [Handover&nbsp;Log](https://github.com/JSP-IT/handover-log) | Shift and responsibility handovers for small businesses: structured handovers, explicit acknowledgement, follow-ups, history and reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handover-log) |
 | [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
 | [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
 
@@ -341,22 +342,24 @@ Get reminded before contracts renew or notice periods end, track expiring certif
 
 #### 💶 Sales and finance
 
-Price quotations with margins, discounts and VAT, publish branded price lists and work out expenses, operating costs and break-even points.
+Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, and forecast cash flow with planned and actual payments.
 
 | Project | Description | Details |
 |---------|-------------|---------|
+| [Cashflow&nbsp;Planner](https://github.com/JSP-IT/cashflow-planner) | Cash flow planning for small businesses: forecasts, scenarios and actuals, with Expense Calculator import. Runs in the browser with the data on your device, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/cashflow-planner) |
 | [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
 | [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists: categories, VAT, CSV import, templates, live preview and PDF export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
 | [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
 
-#### 📦 Data and inventory
+#### 📦 Equipment, inventory and data
 
-Clean, merge and convert CSV files and Excel workbooks, and count stock offline on Android by scanning barcodes.
+Lend shared equipment with QR labels, due dates and reminders, count stock and equipment offline on Android by scanning codes, and clean, merge and convert CSV files and Excel workbooks.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [CSV&nbsp;Excel&nbsp;Toolbox](https://github.com/JSP-IT/csv-excel-toolbox) | Desktop app to clean, merge, convert and split CSV files and Excel workbooks: steps with live preview, presets, CSV/XLSX export. Windows, macOS, Linux. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/csv-excel-toolbox) |
-| [Stock&nbsp;Counter](https://github.com/JSP-IT/stock-counter) | Offline Android app for stock counts: import product lists from CSV, scan barcodes, count and export a discrepancy report. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/stock-counter) |
+| [Equipment&nbsp;Checkout](https://github.com/JSP-IT/equipment-checkout) | Self-hosted register for lending equipment free of charge: who has what and until when, reminders, QR labels, inventory counts with missing items, API and webhooks | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/equipment-checkout) |
+| [Stock&nbsp;Counter](https://github.com/JSP-IT/stock-counter) | Offline Android app for stock counts: import product lists from CSV, scan barcodes, count and export a discrepancy report, or count Equipment Checkout's items by their QR labels with single sign-on. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/stock-counter) |
 
 #### 🔌 Integration
 
