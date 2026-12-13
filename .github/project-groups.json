@@ -4,13 +4,13 @@
   "groups": [
     {
       "title": "🧩 JSP-IT Business Suite",
-      "summary": "Our flagship: nine of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations. People sign in once with Keycloak, and one dashboard shows each app's key numbers and a Today list of their deadlines, meetings, bookings and tasks from every app, with their own permissions. Everyone can subscribe to it in Outlook, Google Calendar or Apple Calendar.\n\nThe apps work together: the business calendar shows every app's deadlines, quotations take products from the price lists and meeting action items become tasks. Groups give everyone the right role in every app, and one Docker Compose setup runs it all on your own server. The apps are Business Calendar, Business Checklists, Meeting Minutes, Office Booking, Contract Reminder, Document Expiry Tracker, Employee Onboarding, Quotation Calculator and Price List Builder; each of them also works on its own.\n\nTry it with realistic example data to see what it is all about: one button fills every app, another removes it.",
+      "summary": "Our flagship: twelve of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, with the three desktop and mobile apps one download away. People sign in once with Keycloak, and one dashboard shows each app's key numbers and a Today list of their deadlines, meetings, bookings and tasks from every app, with their own permissions. Everyone can subscribe to it in Outlook, Google Calendar or Apple Calendar, and one bell gathers every app's notifications.\n\nThe apps work together: the business calendar shows every app's deadlines, quotations take products from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment by its QR labels. The administrator chooses the apps that fit the business, groups give everyone the right role in every app, and one Docker Compose setup runs it all on your own server. Everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data to see what it is all about: one button fills every app, another removes it.",
       "repositories": ["jsp-business-suite"]
     },
     {
-      "title": "📅 Planning, meetings and bookings",
-      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, and book meeting rooms, desks and shared resources.",
-      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking"]
+      "title": "📅 Planning, meetings and daily work",
+      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, and hand over shifts in writing.",
+      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log"]
     },
     {
       "title": "📄 Contracts, documents and people",
@@ -19,13 +19,13 @@
     },
     {
       "title": "💶 Sales and finance",
-      "summary": "Price quotations with margins, discounts and VAT, publish branded price lists and work out expenses, operating costs and break-even points.",
-      "repositories": ["quotation-calculator", "price-list-builder", "expense-calculator"]
+      "summary": "Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, and forecast cash flow with planned and actual payments.",
+      "repositories": ["quotation-calculator", "price-list-builder", "expense-calculator", "cashflow-planner"]
     },
     {
-      "title": "📦 Data and inventory",
-      "summary": "Clean, merge and convert CSV files and Excel workbooks, and count stock offline on Android by scanning barcodes.",
-      "repositories": ["csv-excel-toolbox", "stock-counter"]
+      "title": "📦 Equipment, inventory and data",
+      "summary": "Lend shared equipment with QR labels, due dates and reminders, count stock and equipment offline on Android by scanning codes, and clean, merge and convert CSV files and Excel workbooks.",
+      "repositories": ["equipment-checkout", "stock-counter", "csv-excel-toolbox"]
     },
     {
       "title": "🔌 Integration",
