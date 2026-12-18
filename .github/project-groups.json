@@ -43,6 +43,11 @@
       "repositories": ["sbom-release-diff"]
     },
     {
+      "title": "🧪 AI quality and learning",
+      "summary": "Measure how well your RAG system finds and cites the right sources, with repeatable baseline and candidate comparisons, and learn how quantum circuits work in a simulator that runs in your browser.",
+      "repositories": ["rag-quality-studio", "quantum-lab"]
+    },
+    {
       "title": "💼 More JSP-IT software",
       "summary": "Newer JSP-IT apps for everyday business work that have not been placed in a category yet.",
       "topics": ["jsp-it-software"]
