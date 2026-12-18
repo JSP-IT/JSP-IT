@@ -23,7 +23,7 @@ JSP-IT Solutions Oy is a Finland-based software and IT services company combinin
 
 ## 📦 JSP-Product™ — Business Software Solutions
 
-Our JSP-Product™ portfolio currently includes **114 software solutions** across **15 solution groups**.
+Our JSP-Product™ portfolio currently includes **117 software solutions** across **15 solution groups**.
 
 The portfolio covers a wide range of business needs, including:
 
@@ -109,11 +109,12 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Procurement and inventory</b> · 4 solutions</summary>
+<summary><b>Procurement and inventory</b> · 5 solutions</summary>
 
 - [JSP-Inventory™](https://jsp-it.com/products_show?type=products_inventory): Stock level, location and transaction management
 - [JSP-StockCounter™](https://jsp-it.com/products_show?type=products_stockcounter): Stock counts on a phone with instant discrepancies
 - [JSP-AssetManagement™](https://jsp-it.com/products_show?type=products_assetmanagement): Equipment, asset and responsibility management
+- [JSP-EquipmentCheckout™](https://jsp-it.com/products_show?type=products_equipmentcheckout): Equipment loans, returns, and reminders
 - [JSP-Procurement™](https://jsp-it.com/products_show?type=products_procurement): Purchase need, order and approval management
 
 [View this group in the catalogue →](https://jsp-it.com/products_jsp_overview?category=procurement)
@@ -198,11 +199,12 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Projects and service delivery</b> · 11 solutions</summary>
+<summary><b>Projects and service delivery</b> · 12 solutions</summary>
 
 - [JSP-TimeTracker™](https://jsp-it.com/products_show?type=products_timetrack): Working time and billable work tracking
 - [JSP-ProjectManagement™](https://jsp-it.com/products_show?type=products_projectmanagement): Project, task and resource management
 - [JSP-BusinessCalendar™](https://jsp-it.com/products_show?type=products_businesscalendar): The year’s deadlines on one planning wheel
+- [JSP-HandoverLog™](https://jsp-it.com/products_show?type=products_handoverlog): Acknowledged shift handovers and follow-ups
 - [JSP-FieldService™](https://jsp-it.com/products_show?type=products_fieldservice): Mobile workforce coordination and reporting
 - [JSP-Maintenance™](https://jsp-it.com/products_show?type=products_maintenance): Maintenance, asset and service history management
 - [JSP-BusinessChecklists™](https://jsp-it.com/products_show?type=products_businesschecklists): Recurring routines as scheduled checklists
@@ -217,11 +219,12 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Finance and contracts</b> · 6 solutions</summary>
+<summary><b>Finance and contracts</b> · 7 solutions</summary>
 
 - [JSP-Billing™](https://jsp-it.com/products_show?type=products_billing): Invoice creation, delivery and tracking
 - [JSP-ExpenseManagement™](https://jsp-it.com/products_show?type=products_expensemanagement): Receipt and business expense processing
 - [JSP-ExpenseCalculator™](https://jsp-it.com/products_show?type=products_expensecalculator): Costs, break-even point and scenarios
+- [JSP-CashflowPlanner™](https://jsp-it.com/products_show?type=products_cashflowplanner): Cash flow forecast and shortfall warnings
 - [JSP-ContractManagement™](https://jsp-it.com/products_show?type=products_contractmanagement): Contract, deadline and responsibility management
 - [JSP-ContractReminder™](https://jsp-it.com/products_show?type=products_contractreminder): Contract deadlines as email reminders
 - [JSP-SubscriptionManagement™](https://jsp-it.com/products_show?type=products_subscriptionmanagement): Service subscriptions and recurring billing
@@ -390,6 +393,15 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
+
+#### 🧪 AI quality and learning
+
+Measure how well your RAG system finds and cites the right sources, with repeatable baseline and candidate comparisons, and learn how quantum circuits work in a simulator that runs in your browser.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Quantum&nbsp;Lab](https://github.com/JSP-IT/quantum-lab) | Educational quantum circuit editor and simulator in the browser: Rust statevector engine compiled to WebAssembly, seeded sampling, Finnish and English, local-only. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quantum-lab) |
+| [Rag&nbsp;Quality&nbsp;Studio](https://github.com/JSP-IT/rag-quality-studio) | Self-hosted evaluation of retrieval quality and citation behaviour in existing RAG systems: recall@k, MRR, citation and abstention checks, baseline vs candidate regressions, JSON/CSV/HTML reports, English and Finnish. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/rag-quality-studio) |
 
 Forks and archived repositories are not listed.
 
