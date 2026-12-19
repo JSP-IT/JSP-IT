@@ -323,12 +323,13 @@ Try it with realistic example data: one button fills every app, another removes 
 
 #### 📅 Planning, meetings and daily work
 
-Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, and hand over shifts in writing.
+Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, and write field reports with photos on your phone, even offline.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Business&nbsp;Calendar](https://github.com/JSP-IT/business-calendar) | Annual business planning calendar with an interactive planning wheel, recurring activities, responsibilities, deadlines, PDF and iCalendar export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-calendar) |
 | [Business&nbsp;Checklists](https://github.com/JSP-IT/business-checklists) | Self-hosted checklists for recurring business routines: templates with versions, schedules, assignments, overdue tracking, completion history and PDF/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/business-checklists) |
+| [Field&nbsp;Reporting&nbsp;Mobile](https://github.com/JSP-IT/field-reporting-mobile) | Offline-first field reporting app for Android and iOS: sites, versioned templates, photos without metadata, optional location, PDF and JSON/ZIP/CSV export. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/field-reporting-mobile) |
 | [Handover&nbsp;Log](https://github.com/JSP-IT/handover-log) | Shift and responsibility handovers for small businesses: structured handovers, explicit acknowledgement, follow-ups, history and reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handover-log) |
 | [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
 | [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
@@ -402,6 +403,14 @@ Measure how well your RAG system finds and cites the right sources, with repeata
 |---------|-------------|---------|
 | [Quantum&nbsp;Lab](https://github.com/JSP-IT/quantum-lab) | Educational quantum circuit editor and simulator in the browser: Rust statevector engine compiled to WebAssembly, seeded sampling, Finnish and English, local-only. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quantum-lab) |
 | [Rag&nbsp;Quality&nbsp;Studio](https://github.com/JSP-IT/rag-quality-studio) | Self-hosted evaluation of retrieval quality and citation behaviour in existing RAG systems: recall@k, MRR, citation and abstention checks, baseline vs candidate regressions, JSON/CSV/HTML reports, English and Finnish. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/rag-quality-studio) |
+
+#### 🍓 Devices and hardware
+
+Set up and build the Handlet Raspberry Pi handheld computer: buttons, battery, screen, power-saving and services that start at boot, plus scripts that deploy your own apps to the device.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [Handlet&nbsp;Computer](https://github.com/JSP-IT/handlet-computer) | Developer tools for the Handlet Raspberry Pi 4B handheld computer: setup, GPIO buttons, battery LEDs, power and systemd services, deploy scripts | Python<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handlet-computer) |
 
 Forks and archived repositories are not listed.
 
