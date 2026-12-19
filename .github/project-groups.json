@@ -9,8 +9,8 @@
     },
     {
       "title": "📅 Planning, meetings and daily work",
-      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, and hand over shifts in writing.",
-      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log"]
+      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, and write field reports with photos on your phone, even offline.",
+      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log", "field-reporting-mobile"]
     },
     {
       "title": "📄 Contracts, documents and people",
