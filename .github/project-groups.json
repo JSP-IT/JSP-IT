@@ -9,8 +9,8 @@
     },
     {
       "title": "📅 Planning, meetings and daily work",
-      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, and hand over shifts in writing.",
-      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log"]
+      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, and write field reports with photos on your phone, even offline.",
+      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log", "field-reporting-mobile"]
     },
     {
       "title": "📄 Contracts, documents and people",
@@ -46,6 +46,11 @@
       "title": "🧪 AI quality and learning",
       "summary": "Measure how well your RAG system finds and cites the right sources, with repeatable baseline and candidate comparisons, and learn how quantum circuits work in a simulator that runs in your browser.",
       "repositories": ["rag-quality-studio", "quantum-lab"]
+    },
+    {
+      "title": "🍓 Devices and hardware",
+      "summary": "Set up and build the Handlet Raspberry Pi handheld computer: buttons, battery, screen, power-saving and services that start at boot, plus scripts that deploy your own apps to the device.",
+      "repositories": ["handlet-computer"]
     },
     {
       "title": "💼 More JSP-IT software",
