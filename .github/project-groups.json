@@ -48,6 +48,11 @@
       "repositories": ["rag-quality-studio", "quantum-lab"]
     },
     {
+      "title": "🍓 Devices and hardware",
+      "summary": "Set up and build the Handlet Raspberry Pi handheld computer: buttons, battery, screen, power-saving and services that start at boot, plus scripts that deploy your own apps to the device.",
+      "repositories": ["handlet-computer"]
+    },
+    {
       "title": "💼 More JSP-IT software",
       "summary": "Newer JSP-IT apps for everyday business work that have not been placed in a category yet.",
       "topics": ["jsp-it-software"]
