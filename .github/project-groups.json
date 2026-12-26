@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "names": {"jsp-business-suite": "JSP-IT Business Suite"},
+  "names": {"jsp-business-suite": "Business Suite"},
   "groups": [
     {
-      "title": "🧩 JSP-IT Business Suite",
-      "summary": "Our flagship: twelve of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus three desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
+      "title": "🧩 Business Suite",
+      "summary": "Our flagship: fourteen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
       "repositories": ["jsp-business-suite"]
     },
     {
       "title": "📅 Planning, meetings and daily work",
-      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, and write field reports with photos on your phone, even offline.",
-      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log", "field-reporting-mobile"]
+      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, and write field reports with photos on your phone, even offline.",
+      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log", "timesheet", "field-reporting-mobile"]
     },
     {
       "title": "📄 Contracts, documents and people",
-      "summary": "Get reminded before contracts renew or notice periods end, track expiring certificates, permits and inspections, and guide new employees through a planned onboarding.",
-      "repositories": ["contract-reminder", "document-expiry-tracker", "employee-onboarding"]
+      "summary": "Get reminded before contracts renew or notice periods end, track expiring certificates, permits and inspections, guide new employees through a planned onboarding, and keep employee records, teams and absences in one place.",
+      "repositories": ["contract-reminder", "document-expiry-tracker", "employee-onboarding", "staff-manager"]
     },
     {
       "title": "💶 Sales and finance",
-      "summary": "Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, and forecast cash flow with planned and actual payments.",
-      "repositories": ["quotation-calculator", "price-list-builder", "expense-calculator", "cashflow-planner"]
+      "summary": "Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.",
+      "repositories": ["quotation-calculator", "price-list-builder", "expense-calculator", "mileage-tracker", "cashflow-planner"]
     },
     {
       "title": "📦 Equipment, inventory and data",
