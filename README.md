@@ -23,7 +23,7 @@ JSP-IT Solutions Oy is a Finland-based software and IT services company combinin
 
 ## 📦 JSP-Product™ — Business Software Solutions
 
-Our JSP-Product™ portfolio currently includes **117 software solutions** across **15 solution groups**.
+Our JSP-Product™ portfolio currently includes **120 software solutions** across **15 solution groups**.
 
 The portfolio covers a wide range of business needs, including:
 
@@ -122,12 +122,13 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>HR and workforce</b> · 5 solutions</summary>
+<summary><b>HR and workforce</b> · 6 solutions</summary>
 
 - [JSP-HR™](https://jsp-it.com/products_show?type=products_hr): Employee and employment information management
 - [JSP-Recruitment™](https://jsp-it.com/products_show?type=products_recruitment): Recruitment stages and applicant management
 - [JSP-Training™](https://jsp-it.com/products_show?type=products_training): Training, tasks, and completion management
 - [JSP-EmployeeOnboarding™](https://jsp-it.com/products_show?type=products_employeeonboarding): Onboarding tasks, owners and confirmations
+- [JSP-StaffManager™](https://jsp-it.com/products_show?type=products_staffmanager): People, employments and absences
 - [JSP-ShiftPlanning™](https://jsp-it.com/products_show?type=products_shiftplanning): Shift, availability, and staffing planning
 
 [View this group in the catalogue →](https://jsp-it.com/products_jsp_overview?category=hr)
@@ -199,12 +200,13 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Projects and service delivery</b> · 12 solutions</summary>
+<summary><b>Projects and service delivery</b> · 13 solutions</summary>
 
 - [JSP-TimeTracker™](https://jsp-it.com/products_show?type=products_timetrack): Working time and billable work tracking
 - [JSP-ProjectManagement™](https://jsp-it.com/products_show?type=products_projectmanagement): Project, task and resource management
 - [JSP-BusinessCalendar™](https://jsp-it.com/products_show?type=products_businesscalendar): The year’s deadlines on one planning wheel
 - [JSP-HandoverLog™](https://jsp-it.com/products_show?type=products_handoverlog): Acknowledged shift handovers and follow-ups
+- [JSP-Timesheet™](https://jsp-it.com/products_show?type=products_timesheet): Hours by project and weekly approval
 - [JSP-FieldService™](https://jsp-it.com/products_show?type=products_fieldservice): Mobile workforce coordination and reporting
 - [JSP-Maintenance™](https://jsp-it.com/products_show?type=products_maintenance): Maintenance, asset and service history management
 - [JSP-BusinessChecklists™](https://jsp-it.com/products_show?type=products_businesschecklists): Recurring routines as scheduled checklists
@@ -219,12 +221,13 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Finance and contracts</b> · 7 solutions</summary>
+<summary><b>Finance and contracts</b> · 8 solutions</summary>
 
 - [JSP-Billing™](https://jsp-it.com/products_show?type=products_billing): Invoice creation, delivery and tracking
 - [JSP-ExpenseManagement™](https://jsp-it.com/products_show?type=products_expensemanagement): Receipt and business expense processing
 - [JSP-ExpenseCalculator™](https://jsp-it.com/products_show?type=products_expensecalculator): Costs, break-even point and scenarios
 - [JSP-CashflowPlanner™](https://jsp-it.com/products_show?type=products_cashflowplanner): Cash flow forecast and shortfall warnings
+- [JSP-MileageTracker™](https://jsp-it.com/products_show?type=products_mileagetracker): Business journeys and mileage compensation
 - [JSP-ContractManagement™](https://jsp-it.com/products_show?type=products_contractmanagement): Contract, deadline and responsibility management
 - [JSP-ContractReminder™](https://jsp-it.com/products_show?type=products_contractreminder): Contract deadlines as email reminders
 - [JSP-SubscriptionManagement™](https://jsp-it.com/products_show?type=products_subscriptionmanagement): Service subscriptions and recurring billing
@@ -309,9 +312,9 @@ Original projects developed and published by JSP-IT Solutions as open source und
 <!-- github-projects:start -->
 <!-- Generated from the public GitHub repositories of JSP-IT by the weekly profile sync, grouped by the profile repository's groups file. Edit a description in the repository's About text and a group in the groups file; edits here are overwritten. -->
 
-#### 🧩 JSP-IT Business Suite
+#### 🧩 Business Suite
 
-Our flagship: twelve of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus three desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.
+Our flagship: fourteen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.
 
 The apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.
 
@@ -319,11 +322,11 @@ Try it with realistic example data: one button fills every app, another removes 
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [JSP&#8209;IT&nbsp;Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Twelve JSP-IT business apps as one self-hosted suite: calendar, checklists, meeting minutes, booking, contracts, expiring documents, onboarding, quotations, price lists, equipment lending, handovers and cash flow, working together. Single sign-on with Keycloak, a shared dashboard, app downloads and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
+| [Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Fourteen JSP-IT business apps as one self-hosted suite: calendar, checklists, meetings, booking, contracts, documents, onboarding, staff, working time, quotations, price lists, equipment, handovers and cash flow, working together. Single sign-on with Keycloak, a shared dashboard, app downloads and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
 #### 📅 Planning, meetings and daily work
 
-Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, and write field reports with photos on your phone, even offline.
+Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, and write field reports with photos on your phone, even offline.
 
 | Project | Description | Details |
 |---------|-------------|---------|
@@ -333,25 +336,28 @@ Plan the business year on a shared calendar, run recurring routines from checkli
 | [Handover&nbsp;Log](https://github.com/JSP-IT/handover-log) | Shift and responsibility handovers for small businesses: structured handovers, explicit acknowledgement, follow-ups, history and reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handover-log) |
 | [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
 | [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
+| [Timesheet](https://github.com/JSP-IT/timesheet) | Working time for small businesses: entries and a timer, weekly approval, and CSV and PDF reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/timesheet) |
 
 #### 📄 Contracts, documents and people
 
-Get reminded before contracts renew or notice periods end, track expiring certificates, permits and inspections, and guide new employees through a planned onboarding.
+Get reminded before contracts renew or notice periods end, track expiring certificates, permits and inspections, guide new employees through a planned onboarding, and keep employee records, teams and absences in one place.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Contract&nbsp;Reminder](https://github.com/JSP-IT/contract-reminder) | Lightweight contract deadline and renewal management for small businesses: notice periods, automatic renewals, reminders, calendar and CSV export. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/contract-reminder) |
 | [Document&nbsp;Expiry&nbsp;Tracker](https://github.com/JSP-IT/document-expiry-tracker) | Self-hosted tracker for expiring certificates, permits, inspections and insurance documents: statuses, email reminders, renewal history, CSV and PDF reports. Go, htmx and SQLite; Finnish and English. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-expiry-tracker) |
 | [Employee&nbsp;Onboarding](https://github.com/JSP-IT/employee-onboarding) | Self-hosted employee onboarding planner: templates, task owners and deadlines, progress tracking, employee confirmations and PDF completion reports. Laravel, SQLite/PostgreSQL, Docker. Finnish and English. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/employee-onboarding) |
+| [Staff&nbsp;Manager](https://github.com/JSP-IT/staff-manager) | Employee records, teams and absence requests for small businesses, with approvals and configurable leave balances | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/staff-manager) |
 
 #### 💶 Sales and finance
 
-Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, and forecast cash flow with planned and actual payments.
+Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Cashflow&nbsp;Planner](https://github.com/JSP-IT/cashflow-planner) | Cash flow planning for small businesses: forecasts, scenarios and actuals, with Expense Calculator import. Runs in the browser with the data on your device, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/cashflow-planner) |
 | [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
+| [Mileage&nbsp;Tracker](https://github.com/JSP-IT/mileage-tracker) | Mileage log for small businesses: vehicles, journeys, odometer readings, configurable rates and CSV export. Android, Windows, macOS and Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mileage-tracker) |
 | [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists: categories, VAT, CSV import, templates, live preview and PDF export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
 | [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
 
