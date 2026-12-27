@@ -385,13 +385,14 @@ Check API contracts, validate payloads against their schemas, test field mapping
 
 #### 🛡️ Security, compliance and continuity
 
-Compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
+Run your own security assessments with evidence, risks and corrective actions, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
 | [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
 | [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
+| [Security&nbsp;Audit&nbsp;Toolkit](https://github.com/JSP-IT/security-audit-toolkit) | Self-hosted internal security assessments: evidence, risks, corrective actions and management reports. In Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/security-audit-toolkit) |
 
 #### 🚚 Software delivery
 
@@ -400,6 +401,15 @@ Review what changes between releases before shipping them.
 | Project | Description | Details |
 |---------|-------------|---------|
 | [SBOM&nbsp;Release&nbsp;Diff](https://github.com/JSP-IT/sbom-release-diff) | Deterministic, offline comparison of two CycloneDX JSON SBOMs for release review and CI gates. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/sbom-release-diff) |
+
+#### 🤖 AI workflows and local AI
+
+Draw workflows that combine AI, documents and your other systems and wait for a person's approval, and share AI work between the computers you already have. Both are self-hosted and work with local models.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [AI&nbsp;Workflow&nbsp;Toolkit](https://github.com/JSP-IT/ai-workflow-toolkit) | Self-hosted visual AI workflow automation with human approvals: durable workflows, agents with limits, documents and MCP tools. Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/ai-workflow-toolkit) |
+| [Distributed&nbsp;AI&nbsp;Framework](https://github.com/JSP-IT/distributed-ai-framework) | Use the computers you already have as one coordinated group of AI workers: durable job queue, node agents, local models and a web console. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/distributed-ai-framework) |
 
 #### 🧪 AI quality and learning
 
