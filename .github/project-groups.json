@@ -1,11 +1,16 @@
 {
   "version": 1,
-  "names": {"jsp-business-suite": "Business Suite"},
+  "names": {"jsp-business-suite": "Business Suite", "rag-quality-studio": "RAG Quality Studio"},
   "groups": [
     {
       "title": "🧩 Business Suite",
       "summary": "Our flagship: fourteen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
       "repositories": ["jsp-business-suite"]
+    },
+    {
+      "title": "🔐 AI Security Workbench",
+      "summary": "Our AI and security collection: four self-hosted applications that start with one command, already connected to each other, plus two desktop apps for cleaning up material before you share it. They run on your own server with language models of your own, so your data stays with you. People sign in once with Keycloak, and one start page opens every application, in Finnish or in English.\n\nThe applications work together: a completed assessment in Security Audit Toolkit starts a workflow in AI Workflow Toolkit, which looks up your own guideline for each gap. Distributed AI Framework shares the writing of the proposals between the computers you already have. A person corrects and approves them, and only then do they go back to the assessment as findings. RAG Quality Studio measures how well the search finds the right guideline, and tells when it gets worse. Document Privacy Studio shows what a document reveals, and Local Redact Studio redacts screenshots and logs.\n\nAI proposes, people decide: the seriousness of a gap comes from the assessment by a rule, never from the model. You choose the applications that you need, and each one also works on its own.\n\nTry it with an invented example company, even without downloading a language model.",
+      "repositories": ["ai-security-workbench"]
     },
     {
       "title": "📅 Planning, meetings and daily work",
