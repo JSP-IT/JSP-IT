@@ -324,6 +324,20 @@ Try it with realistic example data: one button fills every app, another removes 
 |---------|-------------|---------|
 | [Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Fourteen JSP-IT business apps as one self-hosted suite: calendar, checklists, meetings, booking, contracts, documents, onboarding, staff, working time, quotations, price lists, equipment, handovers and cash flow, working together. Single sign-on with Keycloak, a shared dashboard, app downloads and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
+#### 🔐 AI Security Workbench
+
+Our AI and security collection: four self-hosted applications that start with one command, connected to each other and to a language model of your own, plus two desktop apps that check a file before you share it. Your data stays on your computers. People sign in once with Keycloak, and one start page opens every application, in Finnish or in English.
+
+The applications work together: a completed security assessment starts a workflow, which looks up your own guideline for each gap, and the computers you already have share the writing of the proposals. A person corrects and approves them, and only then do they go back to the assessment as findings. The search for the guidelines is measured too, and you hear if it gets worse.
+
+AI proposes, people decide. You choose the applications you need, and each one also works on its own.
+
+Try it with an invented example company, even without downloading a language model.
+
+| Project | Description | Details |
+|---------|-------------|---------|
+| [AI&nbsp;Security&nbsp;Workbench](https://github.com/JSP-IT/ai-security-workbench) | AI workflows, a private model cluster, RAG quality checks and security assessments together on your own server. One start page, one command, ready connections. | JavaScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/ai-security-workbench) |
+
 #### 📅 Planning, meetings and daily work
 
 Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, and write field reports with photos on your phone, even offline.
@@ -420,7 +434,7 @@ Measure how well your RAG system finds and cites the right sources, with repeata
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Quantum&nbsp;Lab](https://github.com/JSP-IT/quantum-lab) | Educational quantum circuit editor and simulator in the browser: Rust statevector engine compiled to WebAssembly, seeded sampling, Finnish and English, local-only. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quantum-lab) |
-| [Rag&nbsp;Quality&nbsp;Studio](https://github.com/JSP-IT/rag-quality-studio) | Self-hosted evaluation of retrieval quality and citation behaviour in existing RAG systems: recall@k, MRR, citation and abstention checks, baseline vs candidate regressions, JSON/CSV/HTML reports, English and Finnish. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/rag-quality-studio) |
+| [RAG&nbsp;Quality&nbsp;Studio](https://github.com/JSP-IT/rag-quality-studio) | Self-hosted evaluation of retrieval quality and citation behaviour in existing RAG systems: recall@k, MRR, citation and abstention checks, baseline vs candidate regressions, JSON/CSV/HTML reports, English and Finnish. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/rag-quality-studio) |
 
 #### 🍓 Devices and hardware
 
