@@ -385,12 +385,14 @@ Check API contracts, validate payloads against their schemas, test field mapping
 
 #### 🛡️ Security, compliance and continuity
 
-Run your own security assessments with evidence, risks and corrective actions, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
+Run your own security assessments with evidence, risks and corrective actions, see what a document reveals and redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
 | [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
+| [Document&nbsp;Privacy&nbsp;Studio](https://github.com/JSP-IT/document-privacy-studio) | Local-first, read-only desktop app (Tauri, Rust, TypeScript) that inspects DOCX, XLSX, PPTX and ODT files for privacy metadata before sharing. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-privacy-studio) |
+| [Local&nbsp;Redact&nbsp;Studio](https://github.com/JSP-IT/local-redact-studio) | Offline desktop app (C# and Avalonia) that redacts screenshots and logs before you share them: solid pixel replacement, text pattern detection, metadata removal. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/local-redact-studio) |
 | [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
 | [Security&nbsp;Audit&nbsp;Toolkit](https://github.com/JSP-IT/security-audit-toolkit) | Self-hosted internal security assessments: evidence, risks, corrective actions and management reports. In Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/security-audit-toolkit) |
 
