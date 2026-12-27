@@ -35,8 +35,7 @@
     {
       "title": "🛡️ Security, compliance and continuity",
       "summary": "Run your own security assessments with evidence, risks and corrective actions, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
-      "repositories": ["security-audit-toolkit",
-        "configuration-baseline", "restore-evidence", "data-retention-auditor"]
+      "repositories": ["security-audit-toolkit", "configuration-baseline", "restore-evidence", "data-retention-auditor"]
     },
     {
       "title": "🚚 Software delivery",
@@ -46,10 +45,7 @@
     {
       "title": "🤖 AI workflows and local AI",
       "summary": "Draw workflows that combine AI, documents and your other systems and wait for a person's approval, and share AI work between the computers you already have. Both are self-hosted and work with local models.",
-      "repositories": [
-        "ai-workflow-toolkit",
-        "distributed-ai-framework"
-      ]
+      "repositories": ["ai-workflow-toolkit", "distributed-ai-framework"]
     },
     {
       "title": "🧪 AI quality and learning",
