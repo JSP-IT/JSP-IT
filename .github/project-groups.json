@@ -34,8 +34,8 @@
     },
     {
       "title": "🛡️ Security, compliance and continuity",
-      "summary": "Run your own security assessments with evidence, risks and corrective actions, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
-      "repositories": ["security-audit-toolkit", "configuration-baseline", "restore-evidence", "data-retention-auditor"]
+      "summary": "Run your own security assessments with evidence, risks and corrective actions, see what a document reveals and redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
+      "repositories": ["security-audit-toolkit", "document-privacy-studio", "local-redact-studio", "configuration-baseline", "restore-evidence", "data-retention-auditor"]
     },
     {
       "title": "🚚 Software delivery",
