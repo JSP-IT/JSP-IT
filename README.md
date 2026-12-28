@@ -23,7 +23,7 @@ JSP-IT Solutions Oy is a Finland-based software and IT services company combinin
 
 ## 📦 JSP-Product™ — Business Software Solutions
 
-Our JSP-Product™ portfolio currently includes **120 software solutions** across **15 solution groups**.
+Our JSP-Product™ portfolio currently includes **126 software solutions** across **15 solution groups**.
 
 The portfolio covers a wide range of business needs, including:
 
@@ -47,8 +47,11 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 <!-- Generated from https://jsp-it.com/products_jsp_overview by the weekly catalogue sync. Edits here are overwritten. -->
 
 <details>
-<summary><b>Automation and AI</b> · 10 solutions</summary>
+<summary><b>Automation and AI</b> · 13 solutions</summary>
 
+- [JSP-AIWorkflows™](https://jsp-it.com/products_show?type=products_aiworkflows): AI drafts, a person decides
+- [JSP-DistributedAI™](https://jsp-it.com/products_show?type=products_distributedai): AI tasks on your own computers
+- [JSP-RAGQualityStudio™](https://jsp-it.com/products_show?type=products_ragqualitystudio): Does AI find the right documents?
 - [JSP-AI™](https://jsp-it.com/products_show?type=products_ai): AI assistants and intelligent information processing
 - [JSP-AI-Server™](https://jsp-it.com/products_show?type=products_aiserver): Your organisation's private local AI server
 - [JSP-Agents™](https://jsp-it.com/products_show?type=products_agents): AI agents and governed multi-step workflows
@@ -237,8 +240,11 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Security and identities</b> · 8 solutions</summary>
+<summary><b>Security and identities</b> · 11 solutions</summary>
 
+- [JSP-SecurityAudit™](https://jsp-it.com/products_show?type=products_securityaudit): From questions to the executive report
+- [JSP-DocumentPrivacy™](https://jsp-it.com/products_show?type=products_documentprivacy): What does a document reveal?
+- [JSP-LocalRedact™](https://jsp-it.com/products_show?type=products_localredact): Redact images and logs before sharing
 - [JSP-PasswordVault™](https://jsp-it.com/products_show?type=products_passwordvault): Secure credential and password management
 - [JSP-InformationSecurity™](https://jsp-it.com/products_show?type=products_informationsecurity): Organisation-wide information security improvement
 - [JSP-IdentityManagement™](https://jsp-it.com/products_show?type=products_identitymanagement): User, access rights, and MFA management
