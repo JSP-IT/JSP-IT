@@ -23,7 +23,7 @@ JSP-IT Solutions Oy is a Finland-based software and IT services company combinin
 
 ## 📦 JSP-Product™ — Business Software Solutions
 
-Our JSP-Product™ portfolio currently includes **126 software solutions** across **15 solution groups**.
+Our JSP-Product™ portfolio currently includes **129 software solutions** across **15 solution groups**.
 
 The portfolio covers a wide range of business needs, including:
 
@@ -184,12 +184,13 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Sales and customer relations</b> · 11 solutions</summary>
+<summary><b>Sales and customer relations</b> · 12 solutions</summary>
 
 - [JSP-Ecommerce™](https://jsp-it.com/products_show?type=products_ecommerce): Online sales for products and orders
 - [JSP-AppointmentBooking™](https://jsp-it.com/products_show?type=products_appointmentbooking): Booking for appointments, services and resources
 - [JSP-Signature™](https://jsp-it.com/products_show?type=products_signature): Electronic signing of documents
 - [JSP-CRM™](https://jsp-it.com/products_show?type=products_crm): Customers, sales and communication history
+- [JSP-CustomerRegister™](https://jsp-it.com/products_show?type=products_customerregister): A shared register of customer details
 - [JSP-QuotationCalculator™](https://jsp-it.com/products_show?type=products_quotationcalculator): Quotations with the right prices and margins
 - [JSP-ProductInformation™](https://jsp-it.com/products_show?type=products_productinformation): Consistent product data for every sales channel
 - [JSP-PriceListBuilder™](https://jsp-it.com/products_show?type=products_pricelistbuilder): Polished price lists with the right VAT prices
@@ -203,10 +204,11 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Projects and service delivery</b> · 13 solutions</summary>
+<summary><b>Projects and service delivery</b> · 14 solutions</summary>
 
 - [JSP-TimeTracker™](https://jsp-it.com/products_show?type=products_timetrack): Working time and billable work tracking
 - [JSP-ProjectManagement™](https://jsp-it.com/products_show?type=products_projectmanagement): Project, task and resource management
+- [JSP-ProjectTracker™](https://jsp-it.com/products_show?type=products_projecttracker): Project tasks, hours and costs
 - [JSP-BusinessCalendar™](https://jsp-it.com/products_show?type=products_businesscalendar): The year’s deadlines on one planning wheel
 - [JSP-HandoverLog™](https://jsp-it.com/products_show?type=products_handoverlog): Acknowledged shift handovers and follow-ups
 - [JSP-Timesheet™](https://jsp-it.com/products_show?type=products_timesheet): Hours by project and weekly approval
@@ -224,9 +226,10 @@ Solutions may be deployed in customer-controlled cloud or SaaS environments, on-
 </details>
 
 <details>
-<summary><b>Finance and contracts</b> · 8 solutions</summary>
+<summary><b>Finance and contracts</b> · 9 solutions</summary>
 
 - [JSP-Billing™](https://jsp-it.com/products_show?type=products_billing): Invoice creation, delivery and tracking
+- [JSP-SalesInvoices™](https://jsp-it.com/products_show?type=products_salesinvoices): Sales invoices for work done
 - [JSP-ExpenseManagement™](https://jsp-it.com/products_show?type=products_expensemanagement): Receipt and business expense processing
 - [JSP-ExpenseCalculator™](https://jsp-it.com/products_show?type=products_expensecalculator): Costs, break-even point and scenarios
 - [JSP-CashflowPlanner™](https://jsp-it.com/products_show?type=products_cashflowplanner): Cash flow forecast and shortfall warnings
@@ -414,7 +417,7 @@ Run your own security assessments with evidence, risks and corrective actions, s
 |---------|-------------|---------|
 | [Configuration&nbsp;Baseline](https://github.com/JSP-IT/configuration-baseline) | A lightweight, read-only Go utility for comparing system or application configurations against approved baselines. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/configuration-baseline) |
 | [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
-| [Document&nbsp;Privacy&nbsp;Studio](https://github.com/JSP-IT/document-privacy-studio) | Local-first, read-only desktop app (Tauri, Rust, TypeScript) that inspects DOCX, XLSX, PPTX and ODT files for privacy metadata before sharing. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-privacy-studio) |
+| [Document&nbsp;Privacy&nbsp;Studio](https://github.com/JSP-IT/document-privacy-studio) | Local-first, read-only desktop app (Tauri, Rust, TypeScript) that inspects DOCX, XLSX, PPTX, ODT and PDF files for privacy metadata before sharing. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-privacy-studio) |
 | [Local&nbsp;Redact&nbsp;Studio](https://github.com/JSP-IT/local-redact-studio) | Offline desktop app (C# and Avalonia) that redacts screenshots and logs before you share them: solid pixel replacement, text pattern detection, metadata removal. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/local-redact-studio) |
 | [Network&nbsp;Acceptance&nbsp;Mobile](https://github.com/JSP-IT/network-acceptance-mobile) | Android app for network acceptance tests: DNS, TCP and HTTPS checks against what was agreed, with PDF and JSON reports. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/network-acceptance-mobile) |
 | [PDF&nbsp;Accessibility&nbsp;Preflight](https://github.com/JSP-IT/pdf-accessibility-preflight) | Local, read-only first look at the accessibility structure of PDF documents: tags, headings, alternate texts, tables and forms. Desktop window and command line for CI. | Java<br>![Release](https://img.shields.io/github/v/release/JSP-IT/pdf-accessibility-preflight) |
