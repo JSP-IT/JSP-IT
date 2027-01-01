@@ -320,15 +320,15 @@ Original projects developed and published by JSP-IT Solutions as open source und
 
 #### 🧩 Business Suite
 
-Our flagship: fourteen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.
+Our flagship: seventeen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.
 
-The apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.
+The apps work together: customers come from one register, an accepted quotation becomes a contract draft, a project and an invoice, approved hours are invoiced, meeting action items become tasks, and the cash flow forecast shows what is still to be paid. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.
 
 Try it with realistic example data: one button fills every app, another removes it.
 
 | Project | Description | Details |
 |---------|-------------|---------|
-| [Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Fourteen JSP-IT business apps as one self-hosted suite: calendar, checklists, meetings, booking, contracts, documents, onboarding, staff, working time, quotations, price lists, equipment, handovers and cash flow, working together. Single sign-on with Keycloak, a shared dashboard, app downloads and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
+| [Business&nbsp;Suite](https://github.com/JSP-IT/jsp-business-suite) | Seventeen JSP-IT business apps as one self-hosted suite: customers, quotations, projects, working time, invoices, cash flow, contracts, calendar, checklists, meetings, booking, documents, staff and more, working together. Single sign-on with Keycloak, a shared dashboard, app downloads and one Docker Compose setup. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/jsp-business-suite) |
 
 #### 🔐 AI Security Workbench
 
@@ -346,7 +346,7 @@ Try it with an invented example company, even without downloading a language mod
 
 #### 📅 Planning, meetings and daily work
 
-Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, and write field reports with photos on your phone, even offline.
+Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, follow projects with milestones, hours and budgets, and write field reports with photos on your phone, even offline.
 
 | Project | Description | Details |
 |---------|-------------|---------|
@@ -356,6 +356,7 @@ Plan the business year on a shared calendar, run recurring routines from checkli
 | [Handover&nbsp;Log](https://github.com/JSP-IT/handover-log) | Shift and responsibility handovers for small businesses: structured handovers, explicit acknowledgement, follow-ups, history and reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handover-log) |
 | [Meeting&nbsp;Minutes](https://github.com/JSP-IT/meeting-minutes) | Lightweight, self-hosted meeting minutes, decisions and action-item tracking for small and medium-sized businesses. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/meeting-minutes) |
 | [Office&nbsp;Booking](https://github.com/JSP-IT/office-booking) | Self-hosted booking for meeting rooms, desks and shared resources: availability search, day/week/month calendars, recurring bookings and iCalendar. Blazor, SQLite or PostgreSQL. Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/office-booking) |
+| [Project&nbsp;Management](https://github.com/JSP-IT/project-management) | A self-hosted app for projects, their members, tasks, milestones, budgets and planned hours, with a board and a list. In Finnish and English. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/project-management) |
 | [Timesheet](https://github.com/JSP-IT/timesheet) | Working time for small businesses: entries and a timer, weekly approval, and CSV and PDF reports | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/timesheet) |
 
 #### 📄 Contracts, documents and people
@@ -371,12 +372,14 @@ Get reminded before contracts renew or notice periods end, track expiring certif
 
 #### 💶 Sales and finance
 
-Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.
+Keep customers and sales opportunities in one register, price quotations with margins, discounts and VAT, make invoices and follow what is unpaid, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Cashflow&nbsp;Planner](https://github.com/JSP-IT/cashflow-planner) | Cash flow planning for small businesses: forecasts, scenarios and actuals, with Expense Calculator import. Runs in the browser with the data on your device, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/cashflow-planner) |
+| [Customer&nbsp;Management](https://github.com/JSP-IT/customer-management) | A self-hosted app for customers, their contacts, notes and history, with CSV import, duplicate detection and merging. In Finnish and English. | PHP<br>![Release](https://img.shields.io/github/v/release/JSP-IT/customer-management) |
 | [Expense&nbsp;Calculator](https://github.com/JSP-IT/expense-calculator) | Desktop app for business expenses, operating costs, break-even analysis and scenario comparison. Finnish and English. Windows, macOS, Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/expense-calculator) |
+| [Invoicing](https://github.com/JSP-IT/invoicing) | A self-hosted app for invoice drafts, issued invoices, credit notes and payments, with PDF invoices and CSV export for accounting. In Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/invoicing) |
 | [Mileage&nbsp;Tracker](https://github.com/JSP-IT/mileage-tracker) | Mileage log for small businesses: vehicles, journeys, odometer readings, configurable rates and CSV export. Android, Windows, macOS and Linux. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/mileage-tracker) |
 | [Price&nbsp;List&nbsp;Builder](https://github.com/JSP-IT/price-list-builder) | Create branded product and service price lists: categories, VAT, CSV import, templates, live preview and PDF export. Runs in the browser, or on your own server with shared data and single sign-on. | TypeScript<br>![Release](https://img.shields.io/github/v/release/JSP-IT/price-list-builder) |
 | [Quotation&nbsp;Calculator](https://github.com/JSP-IT/quotation-calculator) | Quotation and profit-margin calculator for small businesses: real-time pricing, markup and margin, discounts, configurable VAT and PDF quotations. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/quotation-calculator) |
@@ -405,7 +408,7 @@ Check API contracts, validate payloads against their schemas, test field mapping
 
 #### 🛡️ Security, compliance and continuity
 
-Run your own security assessments with evidence, risks and corrective actions, see what a document reveals and redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
+Run your own security assessments with evidence, risks and corrective actions, see what a document reveals, check PDF files for accessibility problems, redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
 
 | Project | Description | Details |
 |---------|-------------|---------|
@@ -413,6 +416,7 @@ Run your own security assessments with evidence, risks and corrective actions, s
 | [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
 | [Document&nbsp;Privacy&nbsp;Studio](https://github.com/JSP-IT/document-privacy-studio) | Local-first, read-only desktop app (Tauri, Rust, TypeScript) that inspects DOCX, XLSX, PPTX and ODT files for privacy metadata before sharing. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-privacy-studio) |
 | [Local&nbsp;Redact&nbsp;Studio](https://github.com/JSP-IT/local-redact-studio) | Offline desktop app (C# and Avalonia) that redacts screenshots and logs before you share them: solid pixel replacement, text pattern detection, metadata removal. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/local-redact-studio) |
+| [PDF&nbsp;Accessibility&nbsp;Preflight](https://github.com/JSP-IT/pdf-accessibility-preflight) | Local, read-only first look at the accessibility structure of PDF documents: tags, headings, alternate texts, tables and forms. Desktop window and command line for CI. | Java<br>![Release](https://img.shields.io/github/v/release/JSP-IT/pdf-accessibility-preflight) |
 | [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
 | [Security&nbsp;Audit&nbsp;Toolkit](https://github.com/JSP-IT/security-audit-toolkit) | Self-hosted internal security assessments: evidence, risks, corrective actions and management reports. In Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/security-audit-toolkit) |
 
@@ -444,11 +448,18 @@ Measure how well your RAG system finds and cites the right sources, with repeata
 
 #### 🍓 Devices and hardware
 
-Set up and build the Handlet Raspberry Pi handheld computer: buttons, battery, screen, power-saving and services that start at boot, plus scripts that deploy your own apps to the device.
+Set up and build the Handlet Raspberry Pi handheld computer with its buttons, battery, screen and your own apps, and replay recorded industrial signals to test monitoring software without touching real equipment.
 
 | Project | Description | Details |
 |---------|-------------|---------|
 | [Handlet&nbsp;Computer](https://github.com/JSP-IT/handlet-computer) | Developer tools for the Handlet Raspberry Pi 4B handheld computer: setup, GPIO buttons, battery LEDs, power and systemd services, deploy scripts | Python<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handlet-computer) |
+| [Industrial&nbsp;Signal&nbsp;Replay](https://github.com/JSP-IT/industrial-signal-replay) | Replay machine signals from a file to a test HTTP receiver or MQTT broker, with repeatable delays, gaps and disconnections. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/industrial-signal-replay) |
+
+#### In development
+
+Public repositories with an open-source licence but no published release yet. They are work in progress and not ready for production use.
+
+- [Network Acceptance Mobile](https://github.com/JSP-IT/network-acceptance-mobile): Android app for network acceptance tests: DNS, TCP and HTTPS checks against what was agreed, with PDF and JSON reports. Finnish and English.
 
 Forks and archived repositories are not listed.
 
