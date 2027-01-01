@@ -4,7 +4,7 @@
   "groups": [
     {
       "title": "🧩 Business Suite",
-      "summary": "Our flagship: seventeen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: customers come from one register, an accepted quotation becomes a contract draft, a project and an invoice, approved hours are invoiced, meeting action items become tasks, and the cash flow forecast shows what is still to be paid. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
+      "summary": "Our flagship: seventeen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: customers come from one register, an accepted quotation becomes a contract draft, a project and an invoice, approved hours are invoiced, a new employee gets an onboarding plan, meeting action items become tasks, and the cash flow forecast shows what is still to be paid. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
       "repositories": ["jsp-business-suite"]
     },
     {
@@ -39,8 +39,8 @@
     },
     {
       "title": "🛡️ Security, compliance and continuity",
-      "summary": "Run your own security assessments with evidence, risks and corrective actions, see what a document reveals, check PDF files for accessibility problems, redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
-      "repositories": ["security-audit-toolkit", "document-privacy-studio", "local-redact-studio", "pdf-accessibility-preflight", "configuration-baseline", "restore-evidence", "data-retention-auditor"]
+      "summary": "Run your own security assessments with evidence, risks and corrective actions, see what a document reveals, check PDF files for accessibility problems, redact screenshots and logs before you share them, compare configurations with approved baselines, test on an Android phone that a network works as agreed, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
+      "repositories": ["security-audit-toolkit", "document-privacy-studio", "local-redact-studio", "pdf-accessibility-preflight", "configuration-baseline", "network-acceptance-mobile", "restore-evidence", "data-retention-auditor"]
     },
     {
       "title": "🚚 Software delivery",
