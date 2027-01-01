@@ -4,7 +4,7 @@
   "groups": [
     {
       "title": "🧩 Business Suite",
-      "summary": "Our flagship: fourteen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: quotations take prices from the price lists and become contract drafts, meeting action items become tasks, the cash flow forecast shows what quotations and contracts bring in, and Stock Counter counts the shared equipment. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
+      "summary": "Our flagship: seventeen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.\n\nThe apps work together: customers come from one register, an accepted quotation becomes a contract draft, a project and an invoice, approved hours are invoiced, meeting action items become tasks, and the cash flow forecast shows what is still to be paid. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.\n\nTry it with realistic example data: one button fills every app, another removes it.",
       "repositories": ["jsp-business-suite"]
     },
     {
@@ -14,8 +14,8 @@
     },
     {
       "title": "📅 Planning, meetings and daily work",
-      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, and write field reports with photos on your phone, even offline.",
-      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log", "timesheet", "field-reporting-mobile"]
+      "summary": "Plan the business year on a shared calendar, run recurring routines from checklists, keep meeting minutes with decisions and action items, book meeting rooms, desks and shared resources, hand over shifts in writing, record working time with weekly approval, follow projects with milestones, hours and budgets, and write field reports with photos on your phone, even offline.",
+      "repositories": ["business-calendar", "business-checklists", "meeting-minutes", "office-booking", "handover-log", "timesheet", "project-management", "field-reporting-mobile"]
     },
     {
       "title": "📄 Contracts, documents and people",
@@ -24,8 +24,8 @@
     },
     {
       "title": "💶 Sales and finance",
-      "summary": "Price quotations with margins, discounts and VAT, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.",
-      "repositories": ["quotation-calculator", "price-list-builder", "expense-calculator", "mileage-tracker", "cashflow-planner"]
+      "summary": "Keep customers and sales opportunities in one register, price quotations with margins, discounts and VAT, make invoices and follow what is unpaid, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.",
+      "repositories": ["customer-management", "quotation-calculator", "invoicing", "price-list-builder", "expense-calculator", "mileage-tracker", "cashflow-planner"]
     },
     {
       "title": "📦 Equipment, inventory and data",
@@ -39,8 +39,8 @@
     },
     {
       "title": "🛡️ Security, compliance and continuity",
-      "summary": "Run your own security assessments with evidence, risks and corrective actions, see what a document reveals and redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
-      "repositories": ["security-audit-toolkit", "document-privacy-studio", "local-redact-studio", "configuration-baseline", "restore-evidence", "data-retention-auditor"]
+      "summary": "Run your own security assessments with evidence, risks and corrective actions, see what a document reveals, check PDF files for accessibility problems, redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.",
+      "repositories": ["security-audit-toolkit", "document-privacy-studio", "local-redact-studio", "pdf-accessibility-preflight", "configuration-baseline", "restore-evidence", "data-retention-auditor"]
     },
     {
       "title": "🚚 Software delivery",
@@ -59,8 +59,8 @@
     },
     {
       "title": "🍓 Devices and hardware",
-      "summary": "Set up and build the Handlet Raspberry Pi handheld computer: buttons, battery, screen, power-saving and services that start at boot, plus scripts that deploy your own apps to the device.",
-      "repositories": ["handlet-computer"]
+      "summary": "Set up and build the Handlet Raspberry Pi handheld computer with its buttons, battery, screen and your own apps, and replay recorded industrial signals to test monitoring software without touching real equipment.",
+      "repositories": ["handlet-computer", "industrial-signal-replay"]
     },
     {
       "title": "💼 More JSP-IT software",
