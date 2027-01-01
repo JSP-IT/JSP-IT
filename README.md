@@ -322,7 +322,7 @@ Original projects developed and published by JSP-IT Solutions as open source und
 
 Our flagship: seventeen of the JSP-IT apps below as one self-hosted suite for small and medium-sized organizations, plus four desktop and mobile apps. People sign in once with Keycloak, and one dashboard shows each app's key numbers, a Today list of their deadlines, meetings, bookings and tasks, and one bell for every app's notifications.
 
-The apps work together: customers come from one register, an accepted quotation becomes a contract draft, a project and an invoice, approved hours are invoiced, meeting action items become tasks, and the cash flow forecast shows what is still to be paid. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.
+The apps work together: customers come from one register, an accepted quotation becomes a contract draft, a project and an invoice, approved hours are invoiced, a new employee gets an onboarding plan, meeting action items become tasks, and the cash flow forecast shows what is still to be paid. You choose the apps that fit your field, one Docker Compose setup runs them on your own server, and everything moves to another server in one encrypted file. Each app also works on its own.
 
 Try it with realistic example data: one button fills every app, another removes it.
 
@@ -408,7 +408,7 @@ Check API contracts, validate payloads against their schemas, test field mapping
 
 #### 🛡️ Security, compliance and continuity
 
-Run your own security assessments with evidence, risks and corrective actions, see what a document reveals, check PDF files for accessibility problems, redact screenshots and logs before you share them, compare configurations with approved baselines, document backup restore tests with verifiable evidence and audit data retention against your own rules.
+Run your own security assessments with evidence, risks and corrective actions, see what a document reveals, check PDF files for accessibility problems, redact screenshots and logs before you share them, compare configurations with approved baselines, test on an Android phone that a network works as agreed, document backup restore tests with verifiable evidence and audit data retention against your own rules.
 
 | Project | Description | Details |
 |---------|-------------|---------|
@@ -416,6 +416,7 @@ Run your own security assessments with evidence, risks and corrective actions, s
 | [Data&nbsp;Retention&nbsp;Auditor](https://github.com/JSP-IT/data-retention-auditor) | Read-only Go CLI that evaluates explicitly supplied file inventories against user-defined retention policies, with deterministic Markdown and JSON reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/data-retention-auditor) |
 | [Document&nbsp;Privacy&nbsp;Studio](https://github.com/JSP-IT/document-privacy-studio) | Local-first, read-only desktop app (Tauri, Rust, TypeScript) that inspects DOCX, XLSX, PPTX and ODT files for privacy metadata before sharing. | Rust<br>![Release](https://img.shields.io/github/v/release/JSP-IT/document-privacy-studio) |
 | [Local&nbsp;Redact&nbsp;Studio](https://github.com/JSP-IT/local-redact-studio) | Offline desktop app (C# and Avalonia) that redacts screenshots and logs before you share them: solid pixel replacement, text pattern detection, metadata removal. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/local-redact-studio) |
+| [Network&nbsp;Acceptance&nbsp;Mobile](https://github.com/JSP-IT/network-acceptance-mobile) | Android app for network acceptance tests: DNS, TCP and HTTPS checks against what was agreed, with PDF and JSON reports. Finnish and English. | Kotlin<br>![Release](https://img.shields.io/github/v/release/JSP-IT/network-acceptance-mobile) |
 | [PDF&nbsp;Accessibility&nbsp;Preflight](https://github.com/JSP-IT/pdf-accessibility-preflight) | Local, read-only first look at the accessibility structure of PDF documents: tags, headings, alternate texts, tables and forms. Desktop window and command line for CI. | Java<br>![Release](https://img.shields.io/github/v/release/JSP-IT/pdf-accessibility-preflight) |
 | [Restore&nbsp;Evidence](https://github.com/JSP-IT/restore-evidence) | Read-only Go CLI that documents backup restore tests and verifies restored files against a manifest, with deterministic JSON and HTML reports. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/restore-evidence) |
 | [Security&nbsp;Audit&nbsp;Toolkit](https://github.com/JSP-IT/security-audit-toolkit) | Self-hosted internal security assessments: evidence, risks, corrective actions and management reports. In Finnish and English. | C#<br>![Release](https://img.shields.io/github/v/release/JSP-IT/security-audit-toolkit) |
@@ -454,12 +455,6 @@ Set up and build the Handlet Raspberry Pi handheld computer with its buttons, ba
 |---------|-------------|---------|
 | [Handlet&nbsp;Computer](https://github.com/JSP-IT/handlet-computer) | Developer tools for the Handlet Raspberry Pi 4B handheld computer: setup, GPIO buttons, battery LEDs, power and systemd services, deploy scripts | Python<br>![Release](https://img.shields.io/github/v/release/JSP-IT/handlet-computer) |
 | [Industrial&nbsp;Signal&nbsp;Replay](https://github.com/JSP-IT/industrial-signal-replay) | Replay machine signals from a file to a test HTTP receiver or MQTT broker, with repeatable delays, gaps and disconnections. | Go<br>![Release](https://img.shields.io/github/v/release/JSP-IT/industrial-signal-replay) |
-
-#### In development
-
-Public repositories with an open-source licence but no published release yet. They are work in progress and not ready for production use.
-
-- [Network Acceptance Mobile](https://github.com/JSP-IT/network-acceptance-mobile): Android app for network acceptance tests: DNS, TCP and HTTPS checks against what was agreed, with PDF and JSON reports. Finnish and English.
 
 Forks and archived repositories are not listed.
 
