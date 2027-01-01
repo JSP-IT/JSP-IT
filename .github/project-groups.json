@@ -24,7 +24,7 @@
     },
     {
       "title": "💶 Sales and finance",
-      "summary": "Keep customers and sales opportunities in one register, price quotations with margins, discounts and VAT, send invoices and follow what is unpaid, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.",
+      "summary": "Keep customers and sales opportunities in one register, price quotations with margins, discounts and VAT, make invoices and follow what is unpaid, publish branded price lists, work out expenses, operating costs and break-even points, log business journeys with mileage allowances, and forecast cash flow with planned and actual payments.",
       "repositories": ["customer-management", "quotation-calculator", "invoicing", "price-list-builder", "expense-calculator", "mileage-tracker", "cashflow-planner"]
     },
     {
